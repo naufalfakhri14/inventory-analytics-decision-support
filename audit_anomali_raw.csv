@@ -1,0 +1,7 @@
+raw_id,sumber_dokumen,pemasok_raw,nama_barang_raw,isi_kemasan_raw,harga_kemasan_raw,harga_satuan_raw,alasan_audit
+RAW-183,Buku Catatan Kulakan,Kcg grd,Pilus migr rendang aym gr,,,,Harga kemasan & harga satuan kosong di buku catatan
+RAW-184,Buku Catatan Kulakan,Kcg grd,Potato 1000 an,,,,Harga kemasan & harga satuan kosong di buku catatan
+RAW-047,Buku Catatan Kulakan,Saudaraku,Penggaris pjg,40,15000.0,625.0,Selisih >5% antara harga_satuan_raw dan harga_kemasan_raw / isi_kemasan_num
+RAW-051,Buku Catatan Kulakan,Saudaraku,Promag,30,29000.0,900.0,Selisih >5% antara harga_satuan_raw dan harga_kemasan_raw / isi_kemasan_num
+RAW-067,Buku Catatan Kulakan,Saudaraku,Tisu kcl,6,6000.0,916.0,Selisih >5% antara harga_satuan_raw dan harga_kemasan_raw / isi_kemasan_num
+RAW-136,Buku Catatan Kulakan,Indogrosir,extra jos,10,70000.0,1166.0,Selisih >5% antara harga_satuan_raw dan harga_kemasan_raw / isi_kemasan_num

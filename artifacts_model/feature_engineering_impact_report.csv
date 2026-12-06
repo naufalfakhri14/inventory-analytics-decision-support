@@ -1,0 +1,7 @@
+Eksperimen,Dimensi,KM_Train_Sil,KM_Test_Sil,KM_Train_DBI,KM_Test_DBI,KM_Seed_ARI,AGG_Train_Sil,AGG_Test_Sil,AGG_Test_DBI,Delta_KM_Test_Sil,Delta_KM_Test_DBI
+Exp-1: Baseline Mentah (2 fitur),2,0.4506,0.4349,0.782,0.7212,0.8938,0.4255,0.3787,0.733,0.0,0.0
+Exp-2: + selisih_stok (3 fitur),3,0.464,0.3903,0.6794,0.5953,0.974,0.4565,0.3502,0.6832,-0.0446,-0.1259
+Exp-3: + rasio_stok_minimum [Skenario A] (4 fitur),4,0.4866,0.4694,0.7236,0.5529,1.0,0.4396,0.3636,0.8384,0.0345,-0.1683
+Exp-4A: + nilai_persediaan RAW tanpa log1p (5 fitur),5,0.4173,0.3631,0.859,0.7455,1.0,0.4059,0.3631,0.7455,-0.0718,0.0243
+Exp-4B: + log1p(nilai_persediaan) [Skenario B] (5 fitur),5,0.4369,0.4418,0.7994,0.7208,1.0,0.4056,0.4418,0.7208,0.0069,-0.0004
+Exp-5: Skenario A + OneHot Kategori (14 fitur),14,0.3014,0.2856,1.0995,0.8192,0.9507,0.2989,0.2696,0.9729,-0.1493,0.098

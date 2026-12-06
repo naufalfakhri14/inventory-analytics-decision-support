@@ -1,0 +1,341 @@
+{
+  "meta": {
+    "project_team": "A26-CS153",
+    "umkm": "Warung Sembako Mbak Hesti",
+    "snapshot_date": "2026-11-27",
+    "data_source_badge": "Katalog aktual UMKM + data persediaan sintetis terstruktur",
+    "disclaimer": "Hasil analisis bersifat informasi pendukung berbasis snapshot, bukan data POS dan bukan prediksi pasti kehabisan stok."
+  },
+  "kpi": {
+    "total_sku_fisik": 126,
+    "total_sku_non_fisik": 4,
+    "status_normal": 84,
+    "status_menipis": 31,
+    "status_habis": 11,
+    "total_perlu_restock": 42,
+    "persen_perlu_restock": 33.33,
+    "total_nilai_persediaan_rp": 9497166
+  },
+  "by_category": [
+    {
+      "kategori": "Minuman",
+      "Habis": 2,
+      "Menipis": 5,
+      "Normal": 13,
+      "total_sku": 20,
+      "perlu_restock": 7,
+      "persen_restock": 35.0,
+      "nilai_persediaan_rp": 1585893,
+      "kontribusi_nilai_persen": 16.7
+    },
+    {
+      "kategori": "Mie & Makanan Instan",
+      "Habis": 1,
+      "Menipis": 5,
+      "Normal": 9,
+      "total_sku": 15,
+      "perlu_restock": 6,
+      "persen_restock": 40.0,
+      "nilai_persediaan_rp": 702185,
+      "kontribusi_nilai_persen": 7.39
+    },
+    {
+      "kategori": "Rokok",
+      "Habis": 2,
+      "Menipis": 4,
+      "Normal": 9,
+      "total_sku": 15,
+      "perlu_restock": 6,
+      "persen_restock": 40.0,
+      "nilai_persediaan_rp": 2952300,
+      "kontribusi_nilai_persen": 31.09
+    },
+    {
+      "kategori": "Sabun & Perawatan Diri",
+      "Habis": 1,
+      "Menipis": 3,
+      "Normal": 7,
+      "total_sku": 11,
+      "perlu_restock": 4,
+      "persen_restock": 36.36,
+      "nilai_persediaan_rp": 450065,
+      "kontribusi_nilai_persen": 4.74
+    },
+    {
+      "kategori": "Sembako & Bahan Masak",
+      "Habis": 1,
+      "Menipis": 3,
+      "Normal": 11,
+      "total_sku": 15,
+      "perlu_restock": 4,
+      "persen_restock": 26.67,
+      "nilai_persediaan_rp": 1567953,
+      "kontribusi_nilai_persen": 16.51
+    },
+    {
+      "kategori": "Bumbu & Saus",
+      "Habis": 1,
+      "Menipis": 3,
+      "Normal": 6,
+      "total_sku": 10,
+      "perlu_restock": 4,
+      "persen_restock": 40.0,
+      "nilai_persediaan_rp": 674402,
+      "kontribusi_nilai_persen": 7.1
+    },
+    {
+      "kategori": "Kebersihan Rumah",
+      "Habis": 1,
+      "Menipis": 2,
+      "Normal": 5,
+      "total_sku": 8,
+      "perlu_restock": 3,
+      "persen_restock": 37.5,
+      "nilai_persediaan_rp": 354470,
+      "kontribusi_nilai_persen": 3.73
+    },
+    {
+      "kategori": "Biskuit & Snack",
+      "Habis": 1,
+      "Menipis": 2,
+      "Normal": 10,
+      "total_sku": 13,
+      "perlu_restock": 3,
+      "persen_restock": 23.08,
+      "nilai_persediaan_rp": 404170,
+      "kontribusi_nilai_persen": 4.26
+    },
+    {
+      "kategori": "Obat & Kesehatan",
+      "Habis": 1,
+      "Menipis": 2,
+      "Normal": 6,
+      "total_sku": 9,
+      "perlu_restock": 3,
+      "persen_restock": 33.33,
+      "nilai_persediaan_rp": 274142,
+      "kontribusi_nilai_persen": 2.89
+    },
+    {
+      "kategori": "ATK & Perlengkapan",
+      "Habis": 0,
+      "Menipis": 2,
+      "Normal": 8,
+      "total_sku": 10,
+      "perlu_restock": 2,
+      "persen_restock": 20.0,
+      "nilai_persediaan_rp": 531586,
+      "kontribusi_nilai_persen": 5.6
+    }
+  ],
+  "restock_by_supplier": [
+    {
+      "pemasok_referensi": "Indogrosir",
+      "jumlah_sku_restock": 7,
+      "jumlah_habis": 0,
+      "jumlah_menipis": 7
+    },
+    {
+      "pemasok_referensi": "Unilever",
+      "jumlah_sku_restock": 5,
+      "jumlah_habis": 2,
+      "jumlah_menipis": 3
+    },
+    {
+      "pemasok_referensi": "Indomarco",
+      "jumlah_sku_restock": 5,
+      "jumlah_habis": 1,
+      "jumlah_menipis": 4
+    },
+    {
+      "pemasok_referensi": "Wings",
+      "jumlah_sku_restock": 5,
+      "jumlah_habis": 1,
+      "jumlah_menipis": 4
+    },
+    {
+      "pemasok_referensi": "PT HM Sampoerna Tbk",
+      "jumlah_sku_restock": 3,
+      "jumlah_habis": 1,
+      "jumlah_menipis": 2
+    },
+    {
+      "pemasok_referensi": "Saudaraku",
+      "jumlah_sku_restock": 3,
+      "jumlah_habis": 1,
+      "jumlah_menipis": 2
+    },
+    {
+      "pemasok_referensi": "OT",
+      "jumlah_sku_restock": 2,
+      "jumlah_habis": 2,
+      "jumlah_menipis": 0
+    },
+    {
+      "pemasok_referensi": "Lainnya",
+      "jumlah_sku_restock": 2,
+      "jumlah_habis": 1,
+      "jumlah_menipis": 1
+    },
+    {
+      "pemasok_referensi": "Candra",
+      "jumlah_sku_restock": 2,
+      "jumlah_habis": 0,
+      "jumlah_menipis": 2
+    },
+    {
+      "pemasok_referensi": "Mayora",
+      "jumlah_sku_restock": 2,
+      "jumlah_habis": 0,
+      "jumlah_menipis": 2
+    },
+    {
+      "pemasok_referensi": "Beruang",
+      "jumlah_sku_restock": 1,
+      "jumlah_habis": 1,
+      "jumlah_menipis": 0
+    },
+    {
+      "pemasok_referensi": "Riski",
+      "jumlah_sku_restock": 1,
+      "jumlah_habis": 1,
+      "jumlah_menipis": 0
+    },
+    {
+      "pemasok_referensi": "Kobe",
+      "jumlah_sku_restock": 1,
+      "jumlah_habis": 0,
+      "jumlah_menipis": 1
+    },
+    {
+      "pemasok_referensi": "Lampu",
+      "jumlah_sku_restock": 1,
+      "jumlah_habis": 0,
+      "jumlah_menipis": 1
+    },
+    {
+      "pemasok_referensi": "Plastik",
+      "jumlah_sku_restock": 1,
+      "jumlah_habis": 0,
+      "jumlah_menipis": 1
+    },
+    {
+      "pemasok_referensi": "Tunas",
+      "jumlah_sku_restock": 1,
+      "jumlah_habis": 0,
+      "jumlah_menipis": 1
+    }
+  ],
+  "top_10_deficit": [
+    {
+      "product_id": "PRD-018",
+      "nama_produk": "Indomie Soto",
+      "kategori": "Mie & Makanan Instan",
+      "pemasok_referensi": "Indomarco",
+      "jumlah_stok": 0.0,
+      "batas_minimum": 20.0,
+      "selisih_stok": -20.0,
+      "rasio_stok_minimum": 0.0,
+      "status_stok": "Habis"
+    },
+    {
+      "product_id": "PRD-016",
+      "nama_produk": "Indomie Goreng",
+      "kategori": "Mie & Makanan Instan",
+      "pemasok_referensi": "Indomarco",
+      "jumlah_stok": 4.0,
+      "batas_minimum": 20.0,
+      "selisih_stok": -16.0,
+      "rasio_stok_minimum": 0.2,
+      "status_stok": "Menipis"
+    },
+    {
+      "product_id": "PRD-001",
+      "nama_produk": "Telur Ayam Ras 1 kg",
+      "kategori": "Sembako & Bahan Masak",
+      "pemasok_referensi": "Beruang",
+      "jumlah_stok": 0.0,
+      "batas_minimum": 15.0,
+      "selisih_stok": -15.0,
+      "rasio_stok_minimum": 0.0,
+      "status_stok": "Habis"
+    },
+    {
+      "product_id": "PRD-050",
+      "nama_produk": "Teh Gelas Botol 350 mL",
+      "kategori": "Minuman",
+      "pemasok_referensi": "OT",
+      "jumlah_stok": 0.0,
+      "batas_minimum": 12.0,
+      "selisih_stok": -12.0,
+      "rasio_stok_minimum": 0.0,
+      "status_stok": "Habis"
+    },
+    {
+      "product_id": "PRD-002",
+      "nama_produk": "Minyak Goreng 1 L",
+      "kategori": "Sembako & Bahan Masak",
+      "pemasok_referensi": "Candra",
+      "jumlah_stok": 3.0,
+      "batas_minimum": 15.0,
+      "selisih_stok": -12.0,
+      "rasio_stok_minimum": 0.2,
+      "status_stok": "Menipis"
+    },
+    {
+      "product_id": "PRD-031",
+      "nama_produk": "Sampoerna A Mild 16",
+      "kategori": "Rokok",
+      "pemasok_referensi": "PT HM Sampoerna Tbk",
+      "jumlah_stok": 0.0,
+      "batas_minimum": 10.0,
+      "selisih_stok": -10.0,
+      "rasio_stok_minimum": 0.0,
+      "status_stok": "Habis"
+    },
+    {
+      "product_id": "PRD-039",
+      "nama_produk": "Surya 16",
+      "kategori": "Rokok",
+      "pemasok_referensi": "Riski",
+      "jumlah_stok": 0.0,
+      "batas_minimum": 10.0,
+      "selisih_stok": -10.0,
+      "rasio_stok_minimum": 0.0,
+      "status_stok": "Habis"
+    },
+    {
+      "product_id": "PRD-058",
+      "nama_produk": "Air Mineral Tripanca Gelas",
+      "kategori": "Minuman",
+      "pemasok_referensi": "Lainnya",
+      "jumlah_stok": 0.0,
+      "batas_minimum": 10.0,
+      "selisih_stok": -10.0,
+      "rasio_stok_minimum": 0.0,
+      "status_stok": "Habis"
+    },
+    {
+      "product_id": "PRD-074",
+      "nama_produk": "Wafer Tango 2000",
+      "kategori": "Biskuit & Snack",
+      "pemasok_referensi": "OT",
+      "jumlah_stok": 0.0,
+      "batas_minimum": 10.0,
+      "selisih_stok": -10.0,
+      "rasio_stok_minimum": 0.0,
+      "status_stok": "Habis"
+    },
+    {
+      "product_id": "PRD-079",
+      "nama_produk": "Royco Ayam/Sapi",
+      "kategori": "Bumbu & Saus",
+      "pemasok_referensi": "Unilever",
+      "jumlah_stok": 0.0,
+      "batas_minimum": 10.0,
+      "selisih_stok": -10.0,
+      "rasio_stok_minimum": 0.0,
+      "status_stok": "Habis"
+    }
+  ]
+}

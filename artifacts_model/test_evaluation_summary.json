@@ -1,0 +1,70 @@
+{
+  "tanggal_pengujian": "2026-12-06",
+  "model_version": "kmeans_k4_snapshot_v1",
+  "split_info": {
+    "train_sku": 100,
+    "test_sku": 26,
+    "overlap_id": 0,
+    "metode_split": "Stratified Hold-Out 80/20 (stratify=status_stok, random_state=42)"
+  },
+  "metrik_test_set": {
+    "silhouette_score": 0.4694,
+    "davies_bouldin_index": 0.5529,
+    "calinski_harabasz_index": 15.78
+  },
+  "sanity_check_bisnis": {
+    "semua_habis_di_kritis_atau_menipis": true,
+    "semua_overstock_di_cluster_overstock": false,
+    "semua_input_invalid_ditolak": true
+  },
+  "hasil_edge_cases": [
+    {
+      "skenario": "Stok Habis Total (0 / 10)",
+      "jumlah_stok": 0,
+      "batas_minimum": 10,
+      "pred_cluster_id": 0,
+      "pred_cluster_label": "Stok Kritis / Defisit Dalam",
+      "sesuai_harapan": true
+    },
+    {
+      "skenario": "Stok Sangat Kritis (1 / 15)",
+      "jumlah_stok": 1,
+      "batas_minimum": 15,
+      "pred_cluster_id": 0,
+      "pred_cluster_label": "Stok Kritis / Defisit Dalam",
+      "sesuai_harapan": true
+    },
+    {
+      "skenario": "Tepat di Batas Minimum (10 / 10)",
+      "jumlah_stok": 10,
+      "batas_minimum": 10,
+      "pred_cluster_id": 0,
+      "pred_cluster_label": "Stok Kritis / Defisit Dalam",
+      "sesuai_harapan": false
+    },
+    {
+      "skenario": "Stok Sehat Normal (20 / 10)",
+      "jumlah_stok": 20,
+      "batas_minimum": 10,
+      "pred_cluster_id": 1,
+      "pred_cluster_label": "Stok Menipis / Mendekati Minimum",
+      "sesuai_harapan": false
+    },
+    {
+      "skenario": "Baru Kulakan 1 Dus Besar (45 / 10)",
+      "jumlah_stok": 45,
+      "batas_minimum": 10,
+      "pred_cluster_id": 2,
+      "pred_cluster_label": "Stok Sehat / Operasional Optimal",
+      "sesuai_harapan": false
+    },
+    {
+      "skenario": "Skala Kecil tapi Overstock (12 / 3)",
+      "jumlah_stok": 12,
+      "batas_minimum": 3,
+      "pred_cluster_id": 3,
+      "pred_cluster_label": "Stok Berlebih / Indikasi Overstock",
+      "sesuai_harapan": true
+    }
+  ]
+}

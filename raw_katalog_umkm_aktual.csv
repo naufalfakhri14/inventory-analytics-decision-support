@@ -1,0 +1,326 @@
+raw_id,sumber_dokumen,halaman_atau_nota,pemasok_raw,nama_barang_raw,isi_kemasan_raw,harga_kemasan_raw,harga_satuan_raw,catatan_raw
+RAW-001,Buku Catatan Kulakan,Hal 1,Saudaraku,Amplop paperline mrh,,11500,,Isi kemasan dan harga satuan tidak tertulis
+RAW-002,Buku Catatan Kulakan,Hal 1,Saudaraku,Asepso,3,25000,8333,
+RAW-003,Buku Catatan Kulakan,Hal 1,Saudaraku,Atrico,12,18000,1500,
+RAW-004,Buku Catatan Kulakan,Hal 1,Saudaraku,Antimo Dewasa,10,5000,,Harga satuan tidak ditulis (estimasi 500)
+RAW-005,Buku Catatan Kulakan,Hal 1,Saudaraku,Betadin kcl,6,35000,5833,
+RAW-006,Buku Catatan Kulakan,Hal 1,Saudaraku,Bedak my baby,3,9500,3166,
+RAW-007,Buku Catatan Kulakan,Hal 1,Saudaraku,Bodrexin,12,5000,416,
+RAW-008,Buku Catatan Kulakan,Hal 1,Saudaraku,Bodrex bsr,20,9500,475,
+RAW-009,Buku Catatan Kulakan,Hal 1,Saudaraku,Bodrex F&B,6,13500,2250,Ditulis dengan tanda petik dua (ditto)
+RAW-010,Buku Catatan Kulakan,Hal 1,Saudaraku,Bodrex Extra,6,13500,2250,Ditulis dengan tanda petik dua (ditto)
+RAW-011,Buku Catatan Kulakan,Hal 1,Saudaraku,Bodrex Migran,6,14500,2416,Ditulis dengan tanda petik dua (ditto)
+RAW-012,Buku Catatan Kulakan,Hal 1,Saudaraku,Batre kcl,24,53500,2229,
+RAW-013,Buku Catatan Kulakan,Hal 1,Saudaraku,Batre bsr,1 psg,12925,12925,Satuan tertulis 1 psg
+RAW-014,Buku Catatan Kulakan,Hal 1,Saudaraku,Batre remot,6 psg,21000,3500,Satuan tertulis 6 psg
+RAW-015,Buku Catatan Kulakan,Hal 1,Saudaraku,Buku Sidu 38,10,28000,,Harga satuan tidak ditulis (estimasi 2800)
+RAW-016,Buku Catatan Kulakan,Hal 1,Saudaraku,Buku gmbr A4,5,17000,3400,
+RAW-017,Buku Catatan Kulakan,Hal 1,Saudaraku,Cukur jenggot M2000,24,28000,1166,
+RAW-018,Buku Catatan Kulakan,Hal 1,Saudaraku,Diapet,10,7000,,Harga satuan tidak ditulis (estimasi 700)
+RAW-019,Buku Catatan Kulakan,Hal 1,Saudaraku,Entrostop,20,16500,825,
+RAW-020,Buku Catatan Kulakan,Hal 1,Saudaraku,Folio bergaris,100,22500,,Harga satuan tidak ditulis (estimasi 225)
+RAW-021,Buku Catatan Kulakan,Hal 1,Saudaraku,Fresh Care,3,30625,10208,
+RAW-022,Buku Catatan Kulakan,Hal 1,Saudaraku,GPU,3,28400,9466,
+RAW-023,Buku Catatan Kulakan,Hal 1,Saudaraku,Isi staples,10,8500,,Harga satuan tidak ditulis (estimasi 850)
+RAW-024,Buku Catatan Kulakan,Hal 1,Saudaraku,Jarum jait,10,8500,,Ditto dari Isi staples
+RAW-025,Buku Catatan Kulakan,Hal 1,Saudaraku,Extrajos,12,14000,1166,Duplikat lintas pemasok (juga ada di Indogrosir)
+RAW-026,Buku Catatan Kulakan,Hal 2,Saudaraku,jarum pentul,12,11000,916,Huruf kecil di catatan asli
+RAW-027,Buku Catatan Kulakan,Hal 2,Saudaraku,Korek gas Daiwa,50,48000,960,
+RAW-028,Buku Catatan Kulakan,Hal 2,Saudaraku,Koyo cabe,10,11000,,Harga satuan tidak ditulis (estimasi 1100)
+RAW-029,Buku Catatan Kulakan,Hal 2,Saudaraku,Kapur Ajaib,6,16500,2750,
+RAW-030,Buku Catatan Kulakan,Hal 2,Saudaraku,Kapas Medis,12,53500,4458,
+RAW-031,Buku Catatan Kulakan,Hal 2,Saudaraku,Karet elastis,,23500,,Isi kemasan tidak tertulis
+RAW-032,Buku Catatan Kulakan,Hal 2,Saudaraku,Karton,,2000,,Harga per lembar
+RAW-033,Buku Catatan Kulakan,Hal 2,Saudaraku,Kertas myk,10,8000,,Harga satuan tidak ditulis
+RAW-034,Buku Catatan Kulakan,Hal 2,Saudaraku,Kertas Kopi,10,10000,,Harga satuan tidak ditulis
+RAW-035,Buku Catatan Kulakan,Hal 2,Saudaraku,Kertas marmer,,1000,,Harga per lembar
+RAW-036,Buku Catatan Kulakan,Hal 2,Saudaraku,Lem Kertas,24,10000,416,
+RAW-037,Buku Catatan Kulakan,Hal 2,Saudaraku,Lilin Boomber,8,12000,1500,
+RAW-038,Buku Catatan Kulakan,Hal 2,Saudaraku,Lakban bening,6,48000,8000,
+RAW-039,Buku Catatan Kulakan,Hal 2,Saudaraku,Myk rmbt gatsby br,48,25500,531,
+RAW-040,Buku Catatan Kulakan,Hal 2,Saudaraku,Myk ky pth 15 mL,3,18900,6300,
+RAW-041,Buku Catatan Kulakan,Hal 2,Saudaraku,Mbk silver,12,28500,2375,
+RAW-042,Buku Catatan Kulakan,Hal 2,Saudaraku,Mixagrip,6,19500,3250,
+RAW-043,Buku Catatan Kulakan,Hal 2,Saudaraku,Map Coklat 311,10,10000,,
+RAW-044,Buku Catatan Kulakan,Hal 2,Saudaraku,Ok plast,100,22500,,
+RAW-045,Buku Catatan Kulakan,Hal 2,Saudaraku,Pensil joyco,12,10000,833,
+RAW-046,Buku Catatan Kulakan,Hal 2,Saudaraku,Pengapus,40,10000,250,Typo asli Pengapus (Penghapus)
+RAW-047,Buku Catatan Kulakan,Hal 2,Saudaraku,Penggaris pjg,40,15000,625,Anomali hitung asli: 15000/40=375 tapi tertulis 625 (kemungkinan isi 24)
+RAW-048,Buku Catatan Kulakan,Hal 2,Saudaraku,Peniti,12,6000,500,
+RAW-049,Buku Catatan Kulakan,Hal 2,Saudaraku,Paku payung,10,6500,,
+RAW-050,Buku Catatan Kulakan,Hal 2,Saudaraku,Mkp 30 mL,3,34500,11500,Singkatan Minyak Kayu Putih 30 mL
+RAW-051,Buku Catatan Kulakan,Hal 3,Saudaraku,Promag,30,29000,900,Anomali pembulatan asli: 29000/30=967 tertulis 900
+RAW-052,Buku Catatan Kulakan,Hal 3,Saudaraku,Paramex,12,29000,2416,
+RAW-053,Buku Catatan Kulakan,Hal 3,Saudaraku,Remasil,20,8500,425,
+RAW-054,Buku Catatan Kulakan,Hal 3,Saudaraku,Salonpas,12,9000,750,
+RAW-055,Buku Catatan Kulakan,Hal 3,Saudaraku,Sinzui,6,26750,4458,Duplikat lintas pemasok (juga ada di Indogrosir)
+RAW-056,Buku Catatan Kulakan,Hal 3,Saudaraku,Sabut kawat,12,25000,2083,
+RAW-057,Buku Catatan Kulakan,Hal 3,Saudaraku,Sabut cc prg,12,20000,1666,
+RAW-058,Buku Catatan Kulakan,Hal 3,Saudaraku,Sikat cc ky,12,45000,3750,
+RAW-059,Buku Catatan Kulakan,Hal 3,Saudaraku,Silet goal,5,14500,2900,
+RAW-060,Buku Catatan Kulakan,Hal 3,Saudaraku,Silet tiger,10,5500,,
+RAW-061,Buku Catatan Kulakan,Hal 3,Saudaraku,Solasiban Supreme,12,5000,,
+RAW-062,Buku Catatan Kulakan,Hal 3,Saudaraku,Solasiban Itam,10,8500,,
+RAW-063,Buku Catatan Kulakan,Hal 3,Saudaraku,Spidol kcl,12,12500,1041,
+RAW-064,Buku Catatan Kulakan,Hal 3,Saudaraku,Spidol boardmarker,3,18750,6250,
+RAW-065,Buku Catatan Kulakan,Hal 3,Saudaraku,Sandal Swalow pth 9 9.5,6,60500,10083,
+RAW-066,Buku Catatan Kulakan,Hal 3,Saudaraku,Sandal Swalow pth 10 10.5,6,67000,11166,
+RAW-067,Buku Catatan Kulakan,Hal 3,Saudaraku,Tisu kcl,6,6000,916,Anomali hitung asli: 6000/6=1000
+RAW-068,Buku Catatan Kulakan,Hal 3,Saudaraku,tip ex joyco,3,8750,2916,
+RAW-069,Buku Catatan Kulakan,Hal 3,Saudaraku,tolak a. cair,12,44000,3666,
+RAW-070,Buku Catatan Kulakan,Hal 3,Saudaraku,Ultraflu,6,20000,3333,
+RAW-071,Buku Catatan Kulakan,Hal 4,Plastik,Plastik 1/4,150,11000,73,1 pak/5 = 43000/8600
+RAW-072,Buku Catatan Kulakan,Hal 4,Plastik,Plastik 1/2,94,11000,117,
+RAW-073,Buku Catatan Kulakan,Hal 4,Plastik,Plastik 1kg,65,11000,169,
+RAW-074,Buku Catatan Kulakan,Hal 4,Plastik,Plastik 2kg,40,11000,275,
+RAW-075,Buku Catatan Kulakan,Hal 4,Lampu,Lampu 5 Watt,1,5000,5000,
+RAW-076,Buku Catatan Kulakan,Hal 4,Lampu,Lampu 10 Watt,1,7000,7000,
+RAW-077,Buku Catatan Kulakan,Hal 4,Lampu,Lampu 15 Watt,1,9000,9000,
+RAW-078,Buku Catatan Kulakan,Hal 4,Lampu,Lampu 20 Watt,1,10000,10000,
+RAW-079,Buku Catatan Kulakan,Hal 4,Lainnya,tripanca btl,1 dus,33000,,Air mineral botol
+RAW-080,Buku Catatan Kulakan,Hal 4,Lainnya,tripanca gls,1 dus,20000,,Air mineral gelas
+RAW-081,Buku Catatan Kulakan,Hal 4,Lainnya,Map biasa,,1500,,
+RAW-082,Buku Catatan Kulakan,Hal 4,Lainnya,Arang,,4000,,
+RAW-083,Buku Catatan Kulakan,Hal 4,Lainnya,Abu,3,5000,1666,Abu gosok
+RAW-084,Buku Catatan Kulakan,Hal 4,Lainnya,Asem jw,20,17000,850,
+RAW-085,Buku Catatan Kulakan,Hal 4,Lainnya,Sujiwangi,,3500,,
+RAW-086,Buku Catatan Kulakan,Hal 5,Samp,Samp mild 16,1,35150,35150,Harga per bungkus
+RAW-087,Buku Catatan Kulakan,Hal 5,Tunas,Samp mild 16,1,35200,35200,Duplikat lintas pemasok
+RAW-088,Buku Catatan Kulakan,Hal 5,Riski,Samp mild 16,10,351000,35100,Tertulis harga slop 351000
+RAW-089,Buku Catatan Kulakan,Hal 5,Samp,Samp Kretek,1,15350,15350,
+RAW-090,Buku Catatan Kulakan,Hal 5,Samp,Magnum Kretek,1,13400,13400,
+RAW-091,Buku Catatan Kulakan,Hal 5,Indogrosir,Magnum Kretek,1,13200,13200,Duplikat lintas pemasok
+RAW-092,Buku Catatan Kulakan,Hal 5,Samp,Samp prima krts,1,13450,13450,
+RAW-093,Buku Catatan Kulakan,Hal 5,Samp,Samsu 12,1,19250,19250,
+RAW-094,Buku Catatan Kulakan,Hal 5,Samp,Samsu maestro,1,18400,18400,
+RAW-095,Buku Catatan Kulakan,Hal 5,Samp,Malboro Fb 16 Motion,1,20200,20200,Perlu validasi (di faktur Sampoerna tertulis 26200)
+RAW-096,Buku Catatan Kulakan,Hal 5,Samp,Magnum F,1,26250,26250,
+RAW-097,Buku Catatan Kulakan,Hal 5,Tunas,Surya 12,10,258000,25800,Harga 1 slop
+RAW-098,Buku Catatan Kulakan,Hal 5,Riski,Surya 16,10,348000,34800,Harga 1 slop
+RAW-099,Buku Catatan Kulakan,Hal 5,Tunas,Pasopati 12,1,9000,9000,
+RAW-100,Buku Catatan Kulakan,Hal 5,Tunas,Jaya,1,14000,14000,
+RAW-101,Buku Catatan Kulakan,Hal 5,Indogrosir,BULL,1,28800,28800,
+RAW-102,Buku Catatan Kulakan,Hal 5,Tunas,GF,1,26000,26000,
+RAW-103,Buku Catatan Kulakan,Hal 5,Tunas,Clas mild 16,1,30500,30500,
+RAW-104,Buku Catatan Kulakan,Hal 5,Tunas,Dunhil itm 12,1,23200,23200,
+RAW-105,Buku Catatan Kulakan,Hal 5,Samp,Pasopati 20,1,12750,12750,
+RAW-106,Buku Catatan Kulakan,Hal 5,Indogrosir,Win F,10,285000,28500,Harga 1 slop
+RAW-107,Buku Catatan Kulakan,Hal 5,Samp,Nation b.,1,23450,23450,
+RAW-108,Buku Catatan Kulakan,Hal 5,Indogrosir,GP,10,88000,8800,Harga 1 slop
+RAW-109,Buku Catatan Kulakan,Hal 5,Indogrosir,Flash br,10,90000,9000,Harga 1 slop
+RAW-110,Buku Catatan Kulakan,Hal 5,Indogrosir,Marlong,10,95000,9500,Harga 1 slop
+RAW-111,Buku Catatan Kulakan,Hal 5,Indogrosir,Mami br,1,18500,18500,
+RAW-112,Buku Catatan Kulakan,Hal 5,Indogrosir,Nayon itm,10,165000,16500,Harga 1 slop
+RAW-113,Buku Catatan Kulakan,Hal 6,Samp,mild 12,1,26050,26050,
+RAW-114,Buku Catatan Kulakan,Hal 6,Samp,M Fb 20,1,37900,37900,
+RAW-115,Buku Catatan Kulakan,Hal 6,Samp,M Fb 12,1,23050,23050,
+RAW-116,Buku Catatan Kulakan,Hal 7,Indogrosir,Nomos,,4200,,Obat nyamuk bakar
+RAW-117,Buku Catatan Kulakan,Hal 7,Indogrosir,Pantene,,9700,,Per renceng
+RAW-118,Buku Catatan Kulakan,Hal 7,Indogrosir,H&S Lemon,,9100,,Per renceng
+RAW-119,Buku Catatan Kulakan,Hal 7,Indogrosir,H&S itm,,10000,,Per renceng
+RAW-120,Buku Catatan Kulakan,Hal 7,Indogrosir,trasi abc,,6600,,
+RAW-121,Buku Catatan Kulakan,Hal 7,Indogrosir,Kuah bakso,,4700,,
+RAW-122,Buku Catatan Kulakan,Hal 7,Indogrosir,Masako,,4700,,
+RAW-123,Buku Catatan Kulakan,Hal 7,Indogrosir,Ladaku,,10200,,
+RAW-124,Buku Catatan Kulakan,Hal 7,Indogrosir,energen,,19700,,Per renceng (10 sct)
+RAW-125,Buku Catatan Kulakan,Hal 7,Indogrosir,Madu tj 12/rs,12,10900,908,Duplikat lintas pemasok (juga di Indomarco)
+RAW-126,Buku Catatan Kulakan,Hal 7,Indogrosir,Lrtn btl K3,6,21000,3500,Larutan Cap Kaki Tiga botol
+RAW-127,Buku Catatan Kulakan,Hal 7,Indogrosir,Conditioner pnt,,4700,,
+RAW-128,Buku Catatan Kulakan,Hal 7,Indogrosir,Sosis champ,26,19000,730,
+RAW-129,Buku Catatan Kulakan,Hal 7,Indogrosir,Dencis palasari,,9500,,Duplikat lintas pemasok (juga di Indomarco)
+RAW-130,Buku Catatan Kulakan,Hal 7,Indogrosir,Lwk itm,,16500,,Luwak Hitam per renceng
+RAW-131,Buku Catatan Kulakan,Hal 7,Indogrosir,Lwk pth,,15700,,Luwak White Koffie per renceng
+RAW-132,Buku Catatan Kulakan,Hal 7,Indogrosir,Goodday,,19950,,Per renceng
+RAW-133,Buku Catatan Kulakan,Hal 7,Indogrosir,tb cpcn,12,249500,20791,Torabika Cappuccino (12 renceng)
+RAW-134,Buku Catatan Kulakan,Hal 7,Indogrosir,Ager Swalow Sun,,4200,,
+RAW-135,Buku Catatan Kulakan,Hal 7,Indogrosir,Kispray 24s,,9600,,
+RAW-136,Buku Catatan Kulakan,Hal 7,Indogrosir,extra jos,10,70000,1166,10 pak isi 6 (60 sct)
+RAW-137,Buku Catatan Kulakan,Hal 7,Indogrosir,maizena 150 gr,,7000,,
+RAW-138,Buku Catatan Kulakan,Hal 7,Indogrosir,tpg brs,,8000,,Tepung beras
+RAW-139,Buku Catatan Kulakan,Hal 7,Indogrosir,Sagu tani,,9700,,
+RAW-140,Buku Catatan Kulakan,Hal 7,Indogrosir,bihun 140 gr,,3300,,
+RAW-141,Buku Catatan Kulakan,Hal 7,Indogrosir,teh bendera,,3500,,
+RAW-142,Buku Catatan Kulakan,Hal 7,Indogrosir,adem sr,,54000,,Adem Sari (1 dus/box)
+RAW-143,Buku Catatan Kulakan,Hal 7,Indogrosir,Sinzui,,4400,,Harga satuan
+RAW-144,Buku Catatan Kulakan,Hal 7,Indogrosir,King kong,,5100,,Obat nyamuk
+RAW-145,Buku Catatan Kulakan,Hal 7,Indogrosir,S. kerang,,10200,,
+RAW-146,Buku Catatan Kulakan,Hal 7,Indogrosir,Sprite 390 mL,,4900,,
+RAW-147,Buku Catatan Kulakan,Hal 7,Indogrosir,trasi A,20,5600,280,
+RAW-148,Buku Catatan Kulakan,Hal 7,Indogrosir,Dencis ABC,,11500,,
+RAW-149,Buku Catatan Kulakan,Hal 8,Indomarco,Indomie gr,40,120000,3000,1 dus 40 pcs
+RAW-150,Buku Catatan Kulakan,Hal 8,Indomarco,Indomie kr ayam,40,120000,3000,Ditto dari Indomie gr
+RAW-151,Buku Catatan Kulakan,Hal 8,Indomarco,Indomie Soto,40,114600,2865,
+RAW-152,Buku Catatan Kulakan,Hal 8,Indomarco,Intermie gr,40,52750,1318,
+RAW-153,Buku Catatan Kulakan,Hal 8,Indomarco,Intermie rbs,40,44750,1119,
+RAW-154,Buku Catatan Kulakan,Hal 8,Indomarco,Sarimi gr,24,86750,3614,
+RAW-155,Buku Catatan Kulakan,Hal 8,Indomarco,Sarimi rbs,24,84850,3535,
+RAW-156,Buku Catatan Kulakan,Hal 8,Indomarco,Sarimi gls,,8250,,Per renceng
+RAW-157,Buku Catatan Kulakan,Hal 8,Indomarco,Pop mie bsr,3,13050,4350,
+RAW-158,Buku Catatan Kulakan,Hal 8,Indomarco,mie 3 aym,2,8000,,
+RAW-159,Buku Catatan Kulakan,Hal 8,Indomarco,bihun kcl 150 gr,,3007,,
+RAW-160,Buku Catatan Kulakan,Hal 8,Indomarco,Racik kcl,,16000,,
+RAW-161,Buku Catatan Kulakan,Hal 8,Indomarco,Racik bsr,2,5000,,
+RAW-162,Buku Catatan Kulakan,Hal 8,Indomarco,Sambal 500 an,36,9349,259,
+RAW-163,Buku Catatan Kulakan,Hal 8,Indomarco,Sambal btl 135 mL,2,11800,5900,
+RAW-164,Buku Catatan Kulakan,Hal 8,Indomarco,Kecap 2000 an,6,9300,1550,
+RAW-165,Buku Catatan Kulakan,Hal 8,Indomarco,Santan 65 mL,32,111888,3496,
+RAW-166,Buku Catatan Kulakan,Hal 8,Indomarco,Marinasi,12,9250,770,
+RAW-167,Buku Catatan Kulakan,Hal 8,Indomarco,Bubur Sun,8,11150,1393,
+RAW-168,Buku Catatan Kulakan,Hal 8,Indomarco,Spon cc prg,12,33427,2785,
+RAW-169,Buku Catatan Kulakan,Hal 8,Indomarco,Susu Enak sct,,7150,,Per renceng
+RAW-170,Buku Catatan Kulakan,Hal 8,Indomarco,garem daun,10,28000,,
+RAW-171,Buku Catatan Kulakan,Hal 8,Indomarco,trigu Segitiga 1/2 kg,3,17789,5929,
+RAW-172,Buku Catatan Kulakan,Hal 8,Indomarco,trigu Segitiga 1 kg,,11794,,
+RAW-173,Buku Catatan Kulakan,Hal 9,Indomarco,Alang Sari jrk nps,2,10212,5106,
+RAW-174,Buku Catatan Kulakan,Hal 9,Indomarco,Fresh Care 15+5,,14341,,
+RAW-175,Buku Catatan Kulakan,Hal 9,Indomarco,Go vit,2,8073,,
+RAW-176,Buku Catatan Kulakan,Hal 9,Indomarco,Sambal trasi,,11270,,
+RAW-177,Buku Catatan Kulakan,Hal 9,Indomarco,Sagu,,7600,,
+RAW-178,Buku Catatan Kulakan,Hal 9,Indomarco,ici oca,24,62000,2583,Ichi Ocha botol
+RAW-179,Buku Catatan Kulakan,Hal 9,Indomarco,Lifboy Cair/Sunlight 105 gr,4,6400,1600,
+RAW-180,Buku Catatan Kulakan,Hal 9,Indomarco,Sosis,17,27200,1600,
+RAW-181,Buku Catatan Kulakan,Hal 9,Indomarco,Madu tj,12,8397,699,
+RAW-182,Buku Catatan Kulakan,Hal 9,Indomarco,palasari dencis,2,15860,7930,
+RAW-183,Buku Catatan Kulakan,Hal 10,Kcg grd,Pilus migr rendang aym gr,,,,Harga kosong di buku catatan
+RAW-184,Buku Catatan Kulakan,Hal 10,Kcg grd,Potato 1000 an,,,,Harga kosong di buku catatan
+RAW-185,Buku Catatan Kulakan,Hal 10,Kcg grd,montea,,19700,,1 dus 24 cup
+RAW-186,Buku Catatan Kulakan,Hal 10,Kcg grd,mesis,,8542,,Gery Meses per renceng
+RAW-187,Buku Catatan Kulakan,Hal 10,Kcg grd,Bischoc,,8542,,Ditto dari mesis
+RAW-188,Buku Catatan Kulakan,Hal 10,Kcg grd,Candy jely,,9875,,Okky Jelly per box
+RAW-189,Buku Catatan Kulakan,Hal 10,Kcg grd,Clevo kcl,,2260,,Per pcs 115 ml
+RAW-190,Buku Catatan Kulakan,Hal 10,Kcg grd,Blueband s in 1,3,17377,5792,
+RAW-191,Buku Catatan Kulakan,Hal 10,Kcg grd,matcha drink,,18550,,
+RAW-192,Buku Catatan Kulakan,Hal 10,Kcg grd,Keju,12,10672,889,
+RAW-193,Buku Catatan Kulakan,Hal 10,Kcg grd,Santan,,9141,,
+RAW-194,Buku Catatan Kulakan,Hal 11,Unilever,Royco aym sp,,4622,,Per renceng
+RAW-195,Buku Catatan Kulakan,Hal 11,Unilever,Pepsodent 75 gr,,4301,,
+RAW-196,Buku Catatan Kulakan,Hal 11,Unilever,Rexona,12,22804,1900,
+RAW-197,Buku Catatan Kulakan,Hal 11,Unilever,Wipol,12,9843,820,Tertulis 1 ls
+RAW-198,Buku Catatan Kulakan,Hal 11,Unilever,teh sct,,14119,,Sariwangi
+RAW-199,Buku Catatan Kulakan,Hal 11,Unilever,teh ktk,,5641,,Sariwangi kotak
+RAW-200,Buku Catatan Kulakan,Hal 11,Unilever,Sunlight 100 gr,,1569,,
+RAW-201,Buku Catatan Kulakan,Hal 11,Unilever,Sunlight 260 gr,,4000,,
+RAW-202,Buku Catatan Kulakan,Hal 11,Unilever,bango 77 gr,,2498,,
+RAW-203,Buku Catatan Kulakan,Hal 11,Unilever,bango 1000 an,12,10083,840,Tertulis 1 ls
+RAW-204,Buku Catatan Kulakan,Hal 11,Unilever,Fair & lovely,12,42000,3500,
+RAW-205,Buku Catatan Kulakan,Hal 11,Unilever,Sunsilk clear,,9151,,Per renceng
+RAW-206,Buku Catatan Kulakan,Hal 11,Unilever,Sampo Lifboy,,4582,,Per renceng
+RAW-207,Buku Catatan Kulakan,Hal 11,Unilever,Sabun Lifboy 100 gr,4,17339,4334,
+RAW-208,Buku Catatan Kulakan,Hal 11,Unilever,Sabun Lifboy 68 gr,4,8200,2050,
+RAW-209,Buku Catatan Kulakan,Hal 11,Unilever,Sunsilk Masker,,11997,,
+RAW-210,Buku Catatan Kulakan,Hal 12,Mayora,Roma Klapa,,8200,,
+RAW-211,Buku Catatan Kulakan,Hal 12,Mayora,Slai olai,,16000,,Per box
+RAW-212,Buku Catatan Kulakan,Hal 12,Mayora,Beter,10,16000,,Better 10 pcs
+RAW-213,Buku Catatan Kulakan,Hal 12,Mayora,Bonita,12,19800,1650,
+RAW-214,Buku Catatan Kulakan,Hal 12,Mayora,Malkis,10,8500,,
+RAW-215,Buku Catatan Kulakan,Hal 12,Mayora,Arden,12,20400,,
+RAW-216,Buku Catatan Kulakan,Hal 12,Mayora,Choki2,20,17000,850,
+RAW-217,Buku Catatan Kulakan,Hal 12,Mayora,Super star,24,20400,850,
+RAW-218,Buku Catatan Kulakan,Hal 12,Mayora,Frutivit,24,18000,750,
+RAW-219,Buku Catatan Kulakan,Hal 12,Mayora,Bonita cream,10,17000,,
+RAW-220,Buku Catatan Kulakan,Hal 12,Mayora,Bori,10,8750,,
+RAW-221,Buku Catatan Kulakan,Hal 12,Mayora,Kis,,6250,,Permen Kis per pak
+RAW-222,Buku Catatan Kulakan,Hal 12,Mayora,Kalpa,12,19800,1650,
+RAW-223,Buku Catatan Kulakan,Hal 12,Mayora,astor,,16500,,
+RAW-224,Buku Catatan Kulakan,Hal 12,Nabati,Helo Panda,,8251,,
+RAW-225,Buku Catatan Kulakan,Hal 12,Nabati,Noir wafer,,8500,,
+RAW-226,Buku Catatan Kulakan,Hal 12,Nabati,Siip ah,20,8400,,
+RAW-227,Buku Catatan Kulakan,Hal 12,Nabati,Roll,24,10081,,
+RAW-228,Buku Catatan Kulakan,Hal 12,Nabati,Simba Choco chip 500,,4501,,
+RAW-229,Buku Catatan Kulakan,Hal 12,Nabati,Pasta,30,12601,,
+RAW-230,Buku Catatan Kulakan,Hal 12,Nabati,Nextar choco pie,12,20040,1670,
+RAW-231,Buku Catatan Kulakan,Hal 12,Kobe,tpg srb gn,,20000,,Tepung serbaguna Kobe
+RAW-232,Buku Catatan Kulakan,Hal 12,Kobe,mi krispi,,8500,,
+RAW-233,Buku Catatan Kulakan,Hal 12,Kobe,Bon Cabe,12,9750,,
+RAW-234,Buku Catatan Kulakan,Hal 12,Kobe,Saori,,8150,,
+RAW-235,Buku Catatan Kulakan,Hal 13,OT,Wafer tango 2000,10,16800,,
+RAW-236,Buku Catatan Kulakan,Hal 13,OT,Wafle wahh blastoz stiki,12,20400,1700,
+RAW-237,Buku Catatan Kulakan,Hal 13,OT,Imperial,10,16500,,
+RAW-238,Buku Catatan Kulakan,Hal 13,OT,Canon/Fruz ball,24,10500,,
+RAW-239,Buku Catatan Kulakan,Hal 13,OT,Fullo 1000,24,20167,,
+RAW-240,Buku Catatan Kulakan,Hal 13,OT,Fullo 500,24,10417,,
+RAW-241,Buku Catatan Kulakan,Hal 13,OT,Fugu oops,10,8900,,
+RAW-242,Buku Catatan Kulakan,Hal 13,OT,Permen mint,50,5625,112.5,
+RAW-243,Buku Catatan Kulakan,Hal 13,OT,Sikat gigi,12,33000,2750,Formula
+RAW-244,Buku Catatan Kulakan,Hal 13,OT,teh gls btl 350 mL,,2436,,
+RAW-245,Buku Catatan Kulakan,Hal 13,OT,Emoji,12,18600,1550,
+RAW-246,Buku Catatan Kulakan,Hal 13,OT,Blaster,43,5000,116,
+RAW-247,Buku Catatan Kulakan,Hal 13,OT,Fruzz Gummy,24,10200,425,
+RAW-248,Buku Catatan Kulakan,Hal 14,Wings,Soklin Liquid 1000,8,9420,,
+RAW-249,Buku Catatan Kulakan,Hal 14,Wings,Soklin Lantai 500,12,4320,,
+RAW-250,Buku Catatan Kulakan,Hal 14,Wings,Soklin pemutih 500,6,1980,,
+RAW-251,Buku Catatan Kulakan,Hal 14,Wings,Royal 500,15,4416,,SoKlin Royale
+RAW-252,Buku Catatan Kulakan,Hal 14,Wings,Sedap gr,,2850,,Mie Sedaap Goreng
+RAW-253,Buku Catatan Kulakan,Hal 14,Wings,Sedap rbs Soto,,2716,,Mie Sedaap Soto
+RAW-254,Buku Catatan Kulakan,Hal 14,Wings,Top gl aren,15,16800,,
+RAW-255,Buku Catatan Kulakan,Hal 14,Wings,Top Capucino,15,18375,,
+RAW-256,Buku Catatan Kulakan,Hal 14,Wings,Top mokacino,15,16548,,
+RAW-257,Buku Catatan Kulakan,Hal 14,Wings,Kecap 500,12,4800,400,Kecap Sedaap
+RAW-258,Buku Catatan Kulakan,Hal 14,Wings,Protex isi 8 Extra maxi,,3091,,
+RAW-259,Buku Catatan Kulakan,Hal 14,Wings,Ciptadent 75 gr,,3291,,
+RAW-260,Buku Catatan Kulakan,Hal 14,Wings,Nuvo 100 gr,4,13815,3453,
+RAW-261,Buku Catatan Kulakan,Hal 14,Wings,Fresh 72 gr,,2650,1987.5,Perlu validasi satuan
+RAW-262,Buku Catatan Kulakan,Hal 14,Wings,Power F,,19500,,
+RAW-263,Buku Catatan Kulakan,Hal 14,Wings,Wings/Boom,,1700,,
+RAW-264,Buku Catatan Kulakan,Hal 14,Wings,Hand body Emeron,,3555,,
+RAW-265,Buku Catatan Kulakan,Hal 14,Wings,Bumbu Sedap,18,4548,,
+RAW-266,Buku Catatan Kulakan,Hal 14,Wings,tea jus,,3090,,
+RAW-267,Buku Catatan Kulakan,Hal 14,Wings,Boom 5000,,4400,,
+RAW-268,Buku Catatan Kulakan,Hal 14,Wings,Daia,6,4680,,
+RAW-269,Buku Catatan Kulakan,Hal 14,Wings,Sikat gigi,,2163,,Ciptadent
+RAW-270,Buku Catatan Kulakan,Hal 14,Wings,Papiko,,4620,,
+RAW-271,Buku Catatan Kulakan,Hal 14,Wings,Kecap 1000,,9360,,
+RAW-272,Buku Catatan Kulakan,Hal 15,Wings,milkcow,12,19000,1583,Milku
+RAW-273,Buku Catatan Kulakan,Hal 15,Wings,Pampers XXL,6,16100,2683,
+RAW-274,Buku Catatan Kulakan,Hal 15,Wings,golda,,2948,,Golda Coffee botol
+RAW-275,Buku Catatan Kulakan,Hal 15,Wings,milkjus,10,12360,1236,
+RAW-276,Buku Catatan Kulakan,Hal 15,Wings,teh btl,12,26940,2245,
+RAW-277,Buku Catatan Kulakan,Hal 15,Wings,isoplus,,2470,,
+RAW-278,Buku Catatan Kulakan,Hal 16,Beruang,telor 1kg,,23000,,Telur ayam ras 1 kg
+RAW-279,Buku Catatan Kulakan,Hal 16,Beruang,trigu,,9500,,Terigu curah 1 kg
+RAW-280,Buku Catatan Kulakan,Hal 16,Beruang,Susu klg,,12500,,Susu kental manis kaleng
+RAW-281,Buku Catatan Kulakan,Hal 16,Beruang,gl mrh 1kg,,19000,760,Gula merah 1 kg
+RAW-282,Buku Catatan Kulakan,Hal 16,Beruang,Kopi 1 ons,,67500,,Per pak/kg
+RAW-283,Buku Catatan Kulakan,Hal 16,Beruang,Kopi 1/2 kg,,135000,,
+RAW-284,Buku Catatan Kulakan,Hal 16,Dzakir,Sajiku,,24500,,
+RAW-285,Buku Catatan Kulakan,Hal 17,Riski,Sofel,,5000,,Soffell
+RAW-286,Buku Catatan Kulakan,Hal 17,Riski,Coton bud,,5000,,
+RAW-287,Buku Catatan Kulakan,Hal 17,Riski,Charm mlm 29 cm,,24000,,
+RAW-288,Buku Catatan Kulakan,Hal 17,Riski,Micin,,17000,,
+RAW-289,Buku Catatan Kulakan,Hal 17,Candra,myk grg,,14850,,Perlu validasi tulisan asli (14850/4850)
+RAW-290,Buku Catatan Kulakan,Hal 17,Candra,gulaku,,17500,,Gulaku 1 kg
+RAW-291,Buku Catatan Kulakan,Hal 18,Sumatra Jaya,Komix,30,48000,1600,
+RAW-292,Buku Catatan Kulakan,Hal 18,Sumatra Jaya,Kit mtr,24,15000,625,
+RAW-293,Buku Catatan Kulakan,Hal 18,Sumatra Jaya,Krts kd,50,37000,740,Kertas kado
+RAW-294,Buku Catatan Kulakan,Hal 18,Sumatra Jaya,Pena C88,13,14000,1076,
+RAW-295,Buku Catatan Kulakan,Hal 18,Sumatra Jaya,Peruncing,24,10000,416,
+RAW-296,Buku Catatan Kulakan,Hal 18,Sumatra Jaya,gunting kcl,12,26000,2166,
+RAW-297,Buku Catatan Kulakan,Hal 18,Sumatra Jaya,Carter kcl,12,9000,750,Cutter kecil
+RAW-298,Buku Catatan Kulakan,Hal 18,Sumatra Jaya,Spon mandi,12,26000,2166,
+RAW-299,Buku Catatan Kulakan,Hal 18,Sumatra Jaya,tusuk gigi,20,10000,500,
+RAW-300,Buku Catatan Kulakan,Hal 18,Palian Jaya,Hvs,500,50000,100,1 rim 500 lbr
+RAW-301,Buku Catatan Kulakan,Hal 18,Palian Jaya,Dobel tip ijo,,4000,,
+RAW-302,Buku Catatan Kulakan,Hal 18,Palian Jaya,bk tls biasa,,22000,17000,Ada 2 varian harga (isi 10)
+RAW-303,Faktur Distributor,0060-26-000067161 (05-11-2026),PT Sinar Niaga Sejahtera,SUCO1A-Clevo UHT Cokelat - 115 ml,6,13875,2313,Faktur tunai termasuk PPN
+RAW-304,Faktur Distributor,0060-26-000067161 (05-11-2026),PT Sinar Niaga Sejahtera,SUCO2A-Clevo UHT Stroberi - 115 ml,6,13375,2229,Faktur tunai diskon 3.6%
+RAW-305,Faktur Distributor,0060-26-000067161 (05-11-2026),PT Sinar Niaga Sejahtera,MCC8R-Gery Meses Coklat - 11g,1 rtg,8542,8542,Sesuai catatan Hal 10
+RAW-306,Faktur Distributor,0060-26-000067161 (05-11-2026),PT Sinar Niaga Sejahtera,OKKY JELLY CANDY MANGGA 4.5 gr,24,9875,411,Sesuai catatan Hal 10
+RAW-307,Faktur Distributor,0060-26-000067161 (05-11-2026),PT Sinar Niaga Sejahtera,MTB4-Mountea Blackcurrant 160ml,24,19700,821,Sesuai catatan Hal 10
+RAW-308,Faktur Distributor,0060-26-000067161 (05-11-2026),PT Sinar Niaga Sejahtera,MTR4-Mountea Red Apple 160ml,24,19700,821,Sesuai catatan Hal 10
+RAW-309,Faktur Distributor,0060-26-000067161 (05-11-2026),PT Sinar Niaga Sejahtera,Khas Lada Putih - 2.5g,1 rtg,7536,7536,Faktur tunai diskon 6.22%
+RAW-310,Faktur Distributor,FG587225 (04-11-2026),PT Cipta Niaga Semesta,ROMA BONITA KEJU SUSU BOX 12SCX30G,12,18065,1505,Faktur Mayora net setelah diskon
+RAW-311,Faktur Distributor,FG587225 (04-11-2026),PT Cipta Niaga Semesta,APETITO PIZZA 10BKSX15G,10,14598,1460,Faktur Mayora net setelah diskon
+RAW-312,Faktur Distributor,FG587225 (04-11-2026),PT Cipta Niaga Semesta,BETTER CARAMEL SCH PRM 10SCX27G,10,14598,1460,Faktur Mayora net setelah diskon
+RAW-313,Faktur Distributor,FG587225 (04-11-2026),PT Cipta Niaga Semesta,ROMA ARDEN CHOCOSPLENDID 12SCX27G,12,18613,1551,Faktur Mayora net setelah diskon
+RAW-314,Faktur Distributor,FG587225 (04-11-2026),PT Cipta Niaga Semesta,SLAI OLAI SCHT BLUEB 10SCX32G,10,14598,1460,Faktur Mayora net setelah diskon
+RAW-315,Faktur Distributor,FG587225 (04-11-2026),PT Cipta Niaga Semesta,ROMA SANDWICH CHOCOLATE 5PAX157G,5,27828,5566,Faktur Mayora net setelah diskon
+RAW-316,Faktur Distributor,26VSM007250 (04-11-2026),PT UBN (Unilever),LIFEBUOY SH ANTIKTMB 9.5G,3 rtg,12647,4216,Faktur kredit diskon 8%
+RAW-317,Faktur Distributor,26VSM007250 (04-11-2026),PT UBN (Unilever),LIFEBUOY TS TOTAL10 4X100G,4,17339,4335,Sesuai catatan Hal 11
+RAW-318,Faktur Distributor,26VSM007250 (04-11-2026),PT UBN (Unilever),SUNLIGHT LIME WKB PCH 260GR,12,46565,3880,Faktur kredit diskon 3%
+RAW-319,Faktur Distributor,TTKG0104633110 (05-11-2026),PT HM Sampoerna Tbk,Sampoerna A Mild 12,2,52100,26050,Sesuai catatan Hal 6
+RAW-320,Faktur Distributor,TTKG0104633110 (05-11-2026),PT HM Sampoerna Tbk,DSS Super Premium 12 LEP Maestro,13,239200,18400,Sesuai catatan Hal 5
+RAW-321,Faktur Distributor,TTKG0104633110 (05-11-2026),PT HM Sampoerna Tbk,DSS Kretek 12,2,39500,19750,Samsu 12
+RAW-322,Faktur Distributor,TTKG0104633110 (05-11-2026),PT HM Sampoerna Tbk,Sampoerna Kretek Prima 12,6,80700,13450,Sesuai catatan Hal 5
+RAW-323,Faktur Distributor,TTKG0104633110 (05-11-2026),PT HM Sampoerna Tbk,DSS Magnum Kretek 12,7,93800,13400,Sesuai catatan Hal 5
+RAW-324,Faktur Distributor,TTKG0104633110 (05-11-2026),PT HM Sampoerna Tbk,Marlboro Filter Black Motion 16,1,26200,26200,Faktur resmi 26200 (di catatan Hal 5 tertulis 20200)
+RAW-325,Kredit Nota,TTKG0104633111 (05-11-2026),PT HM Sampoerna Tbk,DSS Magnum 12,1,26250,26250,Kredit nota retur/potongan

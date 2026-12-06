@@ -1,0 +1,83 @@
+{
+  "endpoint_rekomendasi": "POST /api/v1/cluster/predict",
+  "fitur_skenario_a_minimal": [
+    "jumlah_stok",
+    "batas_minimum",
+    "selisih_stok",
+    "rasio_stok_minimum"
+  ],
+  "valid_request_single": {
+    "product_id": "PRD-016",
+    "nama_produk": "Indomie Goreng",
+    "jumlah_stok": 4,
+    "batas_minimum": 20
+  },
+  "valid_request_batch": {
+    "items": [
+      {
+        "product_id": "PRD-018",
+        "jumlah_stok": 0,
+        "batas_minimum": 20
+      },
+      {
+        "product_id": "PRD-003",
+        "jumlah_stok": 8,
+        "batas_minimum": 12
+      },
+      {
+        "product_id": "PRD-019",
+        "jumlah_stok": 38,
+        "batas_minimum": 20
+      },
+      {
+        "product_id": "PRD-045",
+        "jumlah_stok": 60,
+        "batas_minimum": 15
+      }
+    ]
+  },
+  "expected_response_example": {
+    "model_version": "kmeans_k4_snapshot_v1",
+    "data_disclaimer": "Profil karakteristik persediaan dari eksperimen data sintetis; bukan prediksi pasti kehabisan stok.",
+    "product_id": "PRD-016",
+    "computed_features": {
+      "selisih_stok": -16,
+      "rasio_stok_minimum": 0.2
+    },
+    "cluster_id": 0,
+    "cluster_label": "Stok Kritis / Defisit Dalam",
+    "cluster_description": "Stok sangat rendah atau habis dibandingkan batas minimum; direkomendasikan prioritas pemeriksaan daftar restock."
+  },
+  "invalid_requests_for_422_testing": [
+    {
+      "kasus": "Stok negatif",
+      "payload": {
+        "product_id": "PRD-016",
+        "jumlah_stok": -5,
+        "batas_minimum": 20
+      }
+    },
+    {
+      "kasus": "Batas minimum nol",
+      "payload": {
+        "product_id": "PRD-016",
+        "jumlah_stok": 10,
+        "batas_minimum": 0
+      }
+    },
+    {
+      "kasus": "Field wajib kosong",
+      "payload": {
+        "product_id": "PRD-016"
+      }
+    },
+    {
+      "kasus": "Tipe data salah",
+      "payload": {
+        "product_id": "PRD-016",
+        "jumlah_stok": "sepuluh",
+        "batas_minimum": 20
+      }
+    }
+  ]
+}

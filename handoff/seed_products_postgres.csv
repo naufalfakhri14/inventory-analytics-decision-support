@@ -1,0 +1,131 @@
+product_id,nama_produk,kategori,satuan,pemasok_referensi,jenis_pengelolaan,harga_beli_satuan_aktual,harga_jual,batas_minimum,jumlah_stok,status_stok,sumber_data_produk,sumber_data_persediaan,is_active
+PRD-001,Telur Ayam Ras 1 kg,Sembako & Bahan Masak,kg,Beruang,fisik,23000.0,26000,15.0,0.0,Habis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-002,Minyak Goreng 1 L,Sembako & Bahan Masak,liter,Candra,fisik,14850.0,17000,15.0,3.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-003,Gulaku 1 kg,Sembako & Bahan Masak,kg,Candra,fisik,17500.0,19500,12.0,8.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-004,Tepung Terigu Segitiga Biru 1 kg,Sembako & Bahan Masak,kg,Indomarco,fisik,11794.0,13500,10.0,18.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-005,Tepung Terigu Segitiga Biru 500 gr,Sembako & Bahan Masak,bungkus,Indomarco,fisik,5929.0,7000,8.0,15.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-006,Tepung Terigu Curah 1 kg,Sembako & Bahan Masak,kg,Beruang,fisik,9500.0,11000,10.0,20.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-007,Gula Merah 1 kg,Sembako & Bahan Masak,kg,Beruang,fisik,19000.0,22000,6.0,11.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-008,Tepung Beras,Sembako & Bahan Masak,bungkus,Indogrosir,fisik,8000.0,9500,5.0,9.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-009,Tepung Sagu Tani,Sembako & Bahan Masak,bungkus,Indogrosir,fisik,9700.0,11500,5.0,10.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-010,Tepung Maizena 150 gr,Sembako & Bahan Masak,kotak,Indogrosir,fisik,7000.0,8500,4.0,16.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-011,Tepung Serbaguna Kobe,Sembako & Bahan Masak,pak,Kobe,fisik,20000.0,23500,6.0,4.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-012,Blueband Serbaguna 200 gr,Sembako & Bahan Masak,sachet,Kcg grd,fisik,5792.0,7000,8.0,16.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-013,Santan Kara 65 mL,Sembako & Bahan Masak,pcs,Indomarco,fisik,3496.0,4500,12.0,24.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-014,Garam Daun,Sembako & Bahan Masak,bungkus,Indomarco,fisik,2800.0,3500,10.0,22.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-015,Agar-Agar Swallow Sun,Sembako & Bahan Masak,pcs,Indogrosir,fisik,4200.0,5000,5.0,20.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-016,Indomie Goreng,Mie & Makanan Instan,pcs,Indomarco,fisik,3000.0,3500,20.0,4.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-017,Indomie Kari Ayam,Mie & Makanan Instan,pcs,Indomarco,fisik,3000.0,3500,20.0,16.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-018,Indomie Soto,Mie & Makanan Instan,pcs,Indomarco,fisik,2865.0,3500,20.0,0.0,Habis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-019,Mie Sedaap Goreng,Mie & Makanan Instan,pcs,Wings,fisik,2850.0,3500,20.0,38.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-020,Mie Sedaap Soto,Mie & Makanan Instan,pcs,Wings,fisik,2716.0,3500,15.0,12.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-021,Intermie Goreng,Mie & Makanan Instan,pcs,Indomarco,fisik,1318.0,2000,12.0,48.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-022,Intermie Rebus,Mie & Makanan Instan,pcs,Indomarco,fisik,1119.0,2000,12.0,45.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-023,Sarimi Isi 2 Goreng,Mie & Makanan Instan,pcs,Indomarco,fisik,3614.0,4500,10.0,18.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-024,Sarimi Isi 2 Rebus,Mie & Makanan Instan,pcs,Indomarco,fisik,3535.0,4500,10.0,20.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-025,Pop Mie Besar,Mie & Makanan Instan,cup,Indomarco,fisik,4350.0,5500,12.0,9.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-026,Bihun Jagung 140 gr,Mie & Makanan Instan,bungkus,Indogrosir,fisik,3300.0,4500,6.0,12.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-027,Bubur Sun Sachet,Mie & Makanan Instan,sachet,Indomarco,fisik,1393.0,2000,6.0,14.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-028,Sarden Dencis ABC,Mie & Makanan Instan,kaleng,Indogrosir,fisik,11500.0,13500,6.0,4.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-029,Sarden Palasari,Mie & Makanan Instan,kaleng,Indomarco,fisik,7930.0,9500,6.0,11.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-030,Sosis Champ,Mie & Makanan Instan,pcs,Indogrosir,fisik,730.0,1000,15.0,28.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-031,Sampoerna A Mild 16,Rokok,bungkus,PT HM Sampoerna Tbk,fisik,35150.0,37500,10.0,0.0,Habis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-032,Sampoerna A Mild 12,Rokok,bungkus,PT HM Sampoerna Tbk,fisik,26050.0,28000,10.0,6.0,Menipis,aktual_umkm_faktur,sintetis_terstruktur,True
+PRD-033,Dji Sam Soe Super Premium 12 Maestro,Rokok,bungkus,PT HM Sampoerna Tbk,fisik,18400.0,20000,10.0,20.0,Normal,aktual_umkm_faktur,sintetis_terstruktur,True
+PRD-034,Dji Sam Soe Kretek 12,Rokok,bungkus,PT HM Sampoerna Tbk,fisik,19750.0,21500,10.0,18.0,Normal,aktual_umkm_faktur,sintetis_terstruktur,True
+PRD-035,Sampoerna Kretek Prima 12,Rokok,bungkus,PT HM Sampoerna Tbk,fisik,13450.0,15000,10.0,16.0,Normal,aktual_umkm_faktur,sintetis_terstruktur,True
+PRD-036,DSS Magnum Kretek 12,Rokok,bungkus,PT HM Sampoerna Tbk,fisik,13400.0,15000,10.0,19.0,Normal,aktual_umkm_faktur,sintetis_terstruktur,True
+PRD-037,Marlboro Filter Black Motion 16,Rokok,bungkus,PT HM Sampoerna Tbk,fisik,26200.0,28500,8.0,5.0,Menipis,aktual_umkm_faktur,sintetis_terstruktur,True
+PRD-038,Surya 12,Rokok,bungkus,Tunas,fisik,25800.0,28000,10.0,2.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-039,Surya 16,Rokok,bungkus,Riski,fisik,34800.0,37000,10.0,0.0,Habis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-040,Clas Mild 16,Rokok,bungkus,Tunas,fisik,30500.0,33000,6.0,12.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-041,Dunhill Hitam 12,Rokok,bungkus,Tunas,fisik,23200.0,25000,6.0,11.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-042,Win Filter,Rokok,bungkus,Indogrosir,fisik,28500.0,31000,5.0,10.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-043,Bull Rokok,Rokok,bungkus,Indogrosir,fisik,28800.0,31000,5.0,4.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-044,Marlboro Filter Black 20,Rokok,bungkus,PT HM Sampoerna Tbk,fisik,37900.0,40500,5.0,9.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-045,Korek Gas Daiwa,Rokok,pcs,Saudaraku,fisik,960.0,2000,15.0,60.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-046,Mountea Blackcurrant 160 mL,Minuman,cup,PT Sinar Niaga Sejahtera,fisik,821.0,1500,15.0,32.0,Normal,aktual_umkm_faktur,sintetis_terstruktur,True
+PRD-047,Mountea Red Apple 160 mL,Minuman,cup,PT Sinar Niaga Sejahtera,fisik,821.0,1500,15.0,30.0,Normal,aktual_umkm_faktur,sintetis_terstruktur,True
+PRD-048,Clevo UHT Cokelat 115 mL,Minuman,pcs,PT Sinar Niaga Sejahtera,fisik,2313.0,3000,8.0,15.0,Normal,aktual_umkm_faktur,sintetis_terstruktur,True
+PRD-049,Clevo UHT Stroberi 115 mL,Minuman,pcs,PT Sinar Niaga Sejahtera,fisik,2229.0,3000,8.0,14.0,Normal,aktual_umkm_faktur,sintetis_terstruktur,True
+PRD-050,Teh Gelas Botol 350 mL,Minuman,botol,OT,fisik,2436.0,3500,12.0,0.0,Habis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-051,Ichi Ocha Botol,Minuman,botol,Indomarco,fisik,2583.0,3500,10.0,18.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-052,Sprite 390 mL,Minuman,botol,Indogrosir,fisik,4900.0,6000,8.0,5.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-053,Golda Coffee Botol,Minuman,botol,Wings,fisik,2948.0,4000,12.0,24.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-054,Isoplus Botol,Minuman,botol,Wings,fisik,2470.0,3500,8.0,16.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-055,Milku Botol,Minuman,botol,Wings,fisik,1583.0,2500,10.0,8.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-056,Larutan Cap Kaki Tiga Botol,Minuman,botol,Indogrosir,fisik,3500.0,4500,6.0,12.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-057,Air Mineral Tripanca Botol,Minuman,dus,Lainnya,fisik,33000.0,38000,10.0,2.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-058,Air Mineral Tripanca Gelas,Minuman,dus,Lainnya,fisik,20000.0,24000,10.0,0.0,Habis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-059,Kopi Luwak White Koffie,Minuman,renceng,Indogrosir,fisik,15700.0,18500,10.0,7.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-060,Kopi Good Day,Minuman,renceng,Indogrosir,fisik,19950.0,23000,10.0,18.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-061,Top Coffee Gula Aren,Minuman,renceng,Wings,fisik,16800.0,19500,8.0,16.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-062,Energen Sereal,Minuman,renceng,Indogrosir,fisik,19700.0,23000,8.0,6.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-063,Susu Kental Manis Kaleng,Minuman,kaleng,Beruang,fisik,12500.0,14500,8.0,15.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-064,Teh Sariwangi Kotak,Minuman,kotak,Unilever,fisik,5641.0,7000,6.0,12.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-065,Extra Joss Sachet,Minuman,sachet,Indogrosir,fisik,1166.0,1500,12.0,48.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-066,Roma Bonita Keju Susu 30 gr,Biskuit & Snack,pcs,PT Cipta Niaga Semesta,fisik,1505.0,2000,10.0,20.0,Normal,aktual_umkm_faktur,sintetis_terstruktur,True
+PRD-067,Better Caramel 27 gr,Biskuit & Snack,pcs,PT Cipta Niaga Semesta,fisik,1460.0,2000,10.0,18.0,Normal,aktual_umkm_faktur,sintetis_terstruktur,True
+PRD-068,Slai Olai Blueberry 32 gr,Biskuit & Snack,pcs,PT Cipta Niaga Semesta,fisik,1460.0,2000,10.0,16.0,Normal,aktual_umkm_faktur,sintetis_terstruktur,True
+PRD-069,Roma Arden Choco Splendid 27 gr,Biskuit & Snack,pcs,PT Cipta Niaga Semesta,fisik,1551.0,2000,10.0,22.0,Normal,aktual_umkm_faktur,sintetis_terstruktur,True
+PRD-070,Roma Sandwich Chocolate 157 gr,Biskuit & Snack,bungkus,PT Cipta Niaga Semesta,fisik,5566.0,7000,5.0,10.0,Normal,aktual_umkm_faktur,sintetis_terstruktur,True
+PRD-071,Roma Kelapa,Biskuit & Snack,bungkus,Mayora,fisik,8200.0,10000,6.0,4.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-072,Choki-Choki,Biskuit & Snack,pcs,Mayora,fisik,850.0,1000,15.0,54.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-073,Kalpa Wafer,Biskuit & Snack,pcs,Mayora,fisik,1650.0,2000,10.0,8.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-074,Wafer Tango 2000,Biskuit & Snack,pcs,OT,fisik,1680.0,2000,10.0,0.0,Habis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-075,Nextar Choco Pie,Biskuit & Snack,pcs,Nabati,fisik,1670.0,2000,10.0,18.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-076,Gery Meses Coklat 11 gr,Biskuit & Snack,renceng,PT Sinar Niaga Sejahtera,fisik,8542.0,10500,5.0,10.0,Normal,aktual_umkm_faktur,sintetis_terstruktur,True
+PRD-077,Okky Jelly Candy Mangga,Biskuit & Snack,pcs,PT Sinar Niaga Sejahtera,fisik,411.0,500,12.0,48.0,Normal,aktual_umkm_faktur,sintetis_terstruktur,True
+PRD-078,Permen Blaster,Biskuit & Snack,pcs,OT,fisik,116.0,500,15.0,65.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-079,Royco Ayam/Sapi,Bumbu & Saus,renceng,Unilever,fisik,4622.0,6000,10.0,0.0,Habis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-080,Masako Ayam/Sapi,Bumbu & Saus,renceng,Indogrosir,fisik,4700.0,6000,10.0,7.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-081,Ladaku Merica Bubuk,Bumbu & Saus,renceng,Indogrosir,fisik,10200.0,12000,6.0,11.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-082,Kecap Bango 77 gr,Bumbu & Saus,sachet,Unilever,fisik,2498.0,3000,12.0,24.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-083,Kecap Bango 1000an,Bumbu & Saus,sachet,Unilever,fisik,840.0,1000,15.0,10.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-084,Saus Sambal Botol 135 mL,Bumbu & Saus,botol,Indomarco,fisik,5900.0,7500,6.0,12.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-085,Bumbu Racik Indofood,Bumbu & Saus,renceng,Indomarco,fisik,16000.0,19000,6.0,4.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-086,Saori Saus Tiram,Bumbu & Saus,renceng,Kobe,fisik,8150.0,10000,5.0,10.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-087,Bon Cabe Sachet,Bumbu & Saus,renceng,Kobe,fisik,9750.0,12000,5.0,19.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-088,Terasi ABC,Bumbu & Saus,renceng,Indogrosir,fisik,6600.0,8000,5.0,9.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-089,Sabun Lifebuoy Total10 100 gr,Sabun & Perawatan Diri,pcs,PT UBN (Unilever),fisik,4335.0,5500,12.0,24.0,Normal,aktual_umkm_faktur,sintetis_terstruktur,True
+PRD-090,Shampo Lifebuoy Anti Ketombe,Sabun & Perawatan Diri,renceng,PT UBN (Unilever),fisik,4216.0,5500,10.0,18.0,Normal,aktual_umkm_faktur,sintetis_terstruktur,True
+PRD-091,Sabun Nuvo 100 gr,Sabun & Perawatan Diri,pcs,Wings,fisik,3453.0,4500,8.0,16.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-092,Sabun Shinzui,Sabun & Perawatan Diri,pcs,Indogrosir,fisik,4400.0,5500,8.0,6.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-093,Pepsodent 75 gr,Sabun & Perawatan Diri,pcs,Unilever,fisik,4301.0,5500,10.0,0.0,Habis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-094,Ciptadent 75 gr,Sabun & Perawatan Diri,pcs,Wings,fisik,3291.0,4500,8.0,14.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-095,Sikat Gigi Formula,Sabun & Perawatan Diri,pcs,OT,fisik,2750.0,4000,5.0,20.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-096,Shampo Sunsilk/Clear,Sabun & Perawatan Diri,renceng,Unilever,fisik,9151.0,11000,6.0,4.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-097,Rexona Sachet,Sabun & Perawatan Diri,sachet,Unilever,fisik,1900.0,2500,6.0,12.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-098,Bedak My Baby,Sabun & Perawatan Diri,pcs,Saudaraku,fisik,3166.0,4500,4.0,8.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-099,Pampers XXL,Sabun & Perawatan Diri,pcs,Wings,fisik,2683.0,3500,8.0,1.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-100,Sunlight Lime 260 gr,Kebersihan Rumah,pouch,PT UBN (Unilever),fisik,3880.0,5000,12.0,24.0,Normal,aktual_umkm_faktur,sintetis_terstruktur,True
+PRD-101,Sunlight Lime 100 gr,Kebersihan Rumah,pouch,Unilever,fisik,1569.0,2000,15.0,10.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-102,SoKlin Liquid 1000,Kebersihan Rumah,renceng,Wings,fisik,9420.0,11500,10.0,0.0,Habis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-103,SoKlin Lantai 500,Kebersihan Rumah,renceng,Wings,fisik,4320.0,5500,8.0,16.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-104,Deterjen Daia,Kebersihan Rumah,bungkus,Wings,fisik,4680.0,6000,12.0,2.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-105,Wipol Sachet,Kebersihan Rumah,sachet,Unilever,fisik,820.0,1000,10.0,36.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-106,Kispray Sachet 24s,Kebersihan Rumah,renceng,Indogrosir,fisik,9600.0,11500,5.0,10.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-107,Sabut Kawat Cuci Piring,Kebersihan Rumah,pcs,Saudaraku,fisik,2083.0,3000,5.0,20.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-108,Tolak Angin Cair,Obat & Kesehatan,sachet,Saudaraku,fisik,3666.0,4500,10.0,0.0,Habis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-109,Promag Tablet,Obat & Kesehatan,strip,Saudaraku,fisik,967.0,1500,6.0,12.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-110,Paramex Tablet,Obat & Kesehatan,strip,Saudaraku,fisik,2416.0,3500,6.0,4.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-111,Mixagrip Flu,Obat & Kesehatan,strip,Saudaraku,fisik,3250.0,4500,6.0,11.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-112,Bodrex Extra,Obat & Kesehatan,strip,Saudaraku,fisik,2250.0,3000,6.0,24.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-113,Minyak Kayu Putih 30 mL,Obat & Kesehatan,botol,Saudaraku,fisik,11500.0,14000,4.0,7.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-114,Fresh Care Roll On,Obat & Kesehatan,botol,Saudaraku,fisik,10208.0,13000,4.0,3.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-115,Koyo Cabe,Obat & Kesehatan,sachet,Saudaraku,fisik,1100.0,2000,6.0,24.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-116,Komix Obat Batuk,Obat & Kesehatan,sachet,Sumatra Jaya,fisik,1600.0,2500,8.0,16.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-117,Buku Tulis Sidu 38,ATK & Perlengkapan,pcs,Saudaraku,fisik,2800.0,4000,6.0,24.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-118,Pena Standard C88,ATK & Perlengkapan,pcs,Sumatra Jaya,fisik,1076.0,2000,6.0,25.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-119,Pensil Joyko,ATK & Perlengkapan,pcs,Saudaraku,fisik,833.0,1500,6.0,22.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-120,Baterai Kecil AA,ATK & Perlengkapan,pcs,Saudaraku,fisik,2229.0,3000,6.0,24.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-121,Lampu LED 10 Watt,ATK & Perlengkapan,pcs,Lampu,fisik,7000.0,10000,4.0,8.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-122,Lampu LED 15 Watt,ATK & Perlengkapan,pcs,Lampu,fisik,9000.0,12500,4.0,3.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-123,Sandal Swallow 9-9.5,ATK & Perlengkapan,pasang,Saudaraku,fisik,10083.0,13000,4.0,8.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-124,Plastik Kiloan 1 kg,ATK & Perlengkapan,pak,Plastik,fisik,11000.0,13500,6.0,4.0,Menipis,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-125,Lakban Bening,ATK & Perlengkapan,roll,Saudaraku,fisik,8000.0,10500,4.0,16.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-126,Lilin Boomber,ATK & Perlengkapan,pak,Saudaraku,fisik,1500.0,2500,5.0,20.0,Normal,aktual_umkm_catatan,sintetis_terstruktur,True
+PRD-127,Pulsa All Operator 10.000,Layanan Digital,transaksi,Agen Digital,non_fisik,,12000,,,Non-Fisik,sintetis_uji_non_fisik,sintetis_uji_non_fisik,True
+PRD-128,Pulsa All Operator 25.000,Layanan Digital,transaksi,Agen Digital,non_fisik,,27000,,,Non-Fisik,sintetis_uji_non_fisik,sintetis_uji_non_fisik,True
+PRD-129,Token Listrik PLN 20.000,Layanan Digital,transaksi,Agen Digital,non_fisik,,22500,,,Non-Fisik,sintetis_uji_non_fisik,sintetis_uji_non_fisik,True
+PRD-130,Token Listrik PLN 50.000,Layanan Digital,transaksi,Agen Digital,non_fisik,,52500,,,Non-Fisik,sintetis_uji_non_fisik,sintetis_uji_non_fisik,True

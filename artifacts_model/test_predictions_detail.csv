@@ -1,0 +1,27 @@
+product_id,nama_produk,kategori,jumlah_stok,batas_minimum,selisih_stok,rasio_stok_minimum,status_stok,cluster_id,cluster_label,silhouette_sample
+PRD-053,Golda Coffee Botol,Minuman,24.0,12.0,12.0,2.0,Normal,1,Stok Menipis / Mendekati Minimum,0.2261
+PRD-124,Plastik Kiloan 1 kg,ATK & Perlengkapan,4.0,6.0,-2.0,0.67,Menipis,1,Stok Menipis / Mendekati Minimum,0.4093
+PRD-007,Gula Merah 1 kg,Sembako & Bahan Masak,11.0,6.0,5.0,1.83,Normal,1,Stok Menipis / Mendekati Minimum,0.5962
+PRD-022,Intermie Rebus,Mie & Makanan Instan,45.0,12.0,33.0,3.75,Normal,2,Stok Sehat / Operasional Optimal,0.0
+PRD-070,Roma Sandwich Chocolate 157 gr,Biskuit & Snack,10.0,5.0,5.0,2.0,Normal,1,Stok Menipis / Mendekati Minimum,0.5185
+PRD-028,Sarden Dencis ABC,Mie & Makanan Instan,4.0,6.0,-2.0,0.67,Menipis,1,Stok Menipis / Mendekati Minimum,0.4093
+PRD-067,Better Caramel 27 gr,Biskuit & Snack,18.0,10.0,8.0,1.8,Normal,1,Stok Menipis / Mendekati Minimum,0.4775
+PRD-012,Blueband Serbaguna 200 gr,Sembako & Bahan Masak,16.0,8.0,8.0,2.0,Normal,1,Stok Menipis / Mendekati Minimum,0.5243
+PRD-076,Gery Meses Coklat 11 gr,Biskuit & Snack,10.0,5.0,5.0,2.0,Normal,1,Stok Menipis / Mendekati Minimum,0.5185
+PRD-005,Tepung Terigu Segitiga Biru 500 gr,Sembako & Bahan Masak,15.0,8.0,7.0,1.88,Normal,1,Stok Menipis / Mendekati Minimum,0.5681
+PRD-054,Isoplus Botol,Minuman,16.0,8.0,8.0,2.0,Normal,1,Stok Menipis / Mendekati Minimum,0.5243
+PRD-120,Baterai Kecil AA,ATK & Perlengkapan,24.0,6.0,18.0,4.0,Normal,3,Stok Berlebih / Indikasi Overstock,1.0
+PRD-112,Bodrex Extra,Obat & Kesehatan,24.0,6.0,18.0,4.0,Normal,3,Stok Berlebih / Indikasi Overstock,1.0
+PRD-074,Wafer Tango 2000,Biskuit & Snack,0.0,10.0,-10.0,0.0,Habis,0,Stok Kritis / Defisit Dalam,0.3566
+PRD-027,Bubur Sun Sachet,Mie & Makanan Instan,14.0,6.0,8.0,2.33,Normal,1,Stok Menipis / Mendekati Minimum,0.3752
+PRD-083,Kecap Bango 1000an,Bumbu & Saus,10.0,15.0,-5.0,0.67,Menipis,0,Stok Kritis / Defisit Dalam,0.324
+PRD-039,Surya 16,Rokok,0.0,10.0,-10.0,0.0,Habis,0,Stok Kritis / Defisit Dalam,0.3566
+PRD-096,Shampo Sunsilk/Clear,Sabun & Perawatan Diri,4.0,6.0,-2.0,0.67,Menipis,1,Stok Menipis / Mendekati Minimum,0.4093
+PRD-016,Indomie Goreng,Mie & Makanan Instan,4.0,20.0,-16.0,0.2,Menipis,0,Stok Kritis / Defisit Dalam,0.417
+PRD-090,Shampo Lifebuoy Anti Ketombe,Sabun & Perawatan Diri,18.0,10.0,8.0,1.8,Normal,1,Stok Menipis / Mendekati Minimum,0.4775
+PRD-061,Top Coffee Gula Aren,Minuman,16.0,8.0,8.0,2.0,Normal,1,Stok Menipis / Mendekati Minimum,0.5243
+PRD-081,Ladaku Merica Bubuk,Bumbu & Saus,11.0,6.0,5.0,1.83,Normal,1,Stok Menipis / Mendekati Minimum,0.5962
+PRD-011,Tepung Serbaguna Kobe,Sembako & Bahan Masak,4.0,6.0,-2.0,0.67,Menipis,1,Stok Menipis / Mendekati Minimum,0.4093
+PRD-013,Santan Kara 65 mL,Sembako & Bahan Masak,24.0,12.0,12.0,2.0,Normal,1,Stok Menipis / Mendekati Minimum,0.2261
+PRD-085,Bumbu Racik Indofood,Bumbu & Saus,4.0,6.0,-2.0,0.67,Menipis,1,Stok Menipis / Mendekati Minimum,0.4093
+PRD-109,Promag Tablet,Obat & Kesehatan,12.0,6.0,6.0,2.0,Normal,1,Stok Menipis / Mendekati Minimum,0.5509

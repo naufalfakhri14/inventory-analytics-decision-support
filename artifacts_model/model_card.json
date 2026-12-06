@@ -1,0 +1,49 @@
+{
+  "model_version": "kmeans_k4_snapshot_v1",
+  "algoritma_terpilih": "K-Means Clustering (k=4) dalam Scikit-learn Pipeline (StandardScaler + KMeans)",
+  "alasan_pemilihan": "Menghasilkan pemisahan 4 profil persediaan yang jelas & mudah diinterpretasikan secara bisnis (Kritis, Menipis, Sehat, Overstock), stabil lintas random seed, menggeneralisasi dengan baik ke data Test 20%, dan mendukung metode .predict() secara native untuk serving real-time di FastAPI.",
+  "fitur_input": [
+    "jumlah_stok",
+    "batas_minimum",
+    "selisih_stok",
+    "rasio_stok_minimum"
+  ],
+  "evaluasi_k4": {
+    "Algoritma": "KMeans",
+    "k": 4,
+    "Train_Silhouette": 0.4866,
+    "Test_Silhouette": 0.4694,
+    "Train_DBI": 0.7236,
+    "Test_DBI": 0.5529,
+    "Train_CH": 92.34,
+    "Min_Cluster_Size": 11,
+    "Seed_Stability_ARI": 1.0
+  },
+  "profil_label": {
+    "2": {
+      "cluster_id": 0,
+      "cluster_label": "Stok Kritis / Defisit Dalam",
+      "cluster_description": "Stok habis atau jauh di bawah batas minimum; prioritas pemeriksaan restock."
+    },
+    "1": {
+      "cluster_id": 1,
+      "cluster_label": "Stok Menipis / Mendekati Minimum",
+      "cluster_description": "Stok berada di sekitar atau sedikit di bawah batas minimum; masuk daftar restock."
+    },
+    "0": {
+      "cluster_id": 2,
+      "cluster_label": "Stok Sehat / Operasional Optimal",
+      "cluster_description": "Stok berada pada rentang aman di atas batas minimum."
+    },
+    "3": {
+      "cluster_id": 3,
+      "cluster_label": "Stok Berlebih / Indikasi Overstock",
+      "cluster_description": "Stok jauh melampaui batas minimum (rasio tinggi); tunda pembelian ulang."
+    }
+  },
+  "keterbatasan": [
+    "Dilatih pada data persediaan sintetis terstruktur (100 SKU train, 26 SKU test); bukan kondisi stok aktual rak.",
+    "Hanya memotret profil persediaan snapshot (tidak menggunakan data penjualan POS atau lead time pemasok).",
+    "Berfungsi sebagai informasi pendukung di aplikasi, tidak menggantikan aturan status stok & daftar restock."
+  ]
+}

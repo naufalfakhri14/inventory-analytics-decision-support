@@ -1,0 +1,118 @@
+movement_id,tanggal,waktu,product_id,nama_produk,jenis_pergerakan,jumlah,stok_sebelum,stok_sesudah,pengguna,peran_pengguna,keterangan,sumber_data
+MOV-001,2026-11-01,08:15:00,PRD-001,Telur Ayam Ras 1 kg,barang_keluar,6,20,14,Bu Hesti,Pemilik Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-002,2026-11-01,09:30:00,PRD-016,Indomie Goreng,barang_keluar,12,32,20,Rina,Penjaga Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-003,2026-11-01,11:10:00,PRD-002,Minyak Goreng 1 L,barang_keluar,5,18,13,Rina,Penjaga Warung,Pencatatan keluar harian awal bulan,sintetis_simulasi
+MOV-004,2026-11-01,14:20:00,PRD-031,Sampoerna A Mild 16,barang_keluar,5,15,10,Budi,Penjaga Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-005,2026-11-01,15:45:00,PRD-050,Teh Gelas Botol 350 mL,barang_keluar,6,16,10,Rina,Penjaga Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-006,2026-11-01,17:00:00,PRD-058,Air Mineral Tripanca Gelas,barang_keluar,4,12,8,Budi,Penjaga Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-007,2026-11-02,08:40:00,PRD-045,Korek Gas Daiwa,barang_masuk,50,22,72,Bu Hesti,Pemilik Warung,Kulakan Saudaraku 1 box isi 50 pcs,sintetis_simulasi
+MOV-008,2026-11-02,10:15:00,PRD-003,Gulaku 1 kg,barang_keluar,4,16,12,Rina,Penjaga Warung,Pencatatan keluar harian awal bulan,sintetis_simulasi
+MOV-009,2026-11-02,12:30:00,PRD-018,Indomie Soto,barang_keluar,8,28,20,Rina,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-010,2026-11-02,14:05:00,PRD-032,Sampoerna A Mild 12,barang_keluar,3,12,9,Budi,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-011,2026-11-02,16:20:00,PRD-046,Mountea Blackcurrant 160 mL,barang_keluar,6,24,18,Rina,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-012,2026-11-02,18:00:00,PRD-102,SoKlin Liquid 1000,barang_keluar,3,9,6,Bu Hesti,Pemilik Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-013,2026-11-03,09:00:00,PRD-117,Buku Tulis Sidu 38,barang_masuk,10,16,26,Bu Hesti,Pemilik Warung,Kulakan Saudaraku 1 pak isi 10,sintetis_simulasi
+MOV-014,2026-11-03,11:25:00,PRD-019,Mie Sedaap Goreng,barang_keluar,9,25,16,Rina,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-015,2026-11-03,13:40:00,PRD-033,Dji Sam Soe Super Premium 12 Maestro,barang_keluar,4,18,14,Budi,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-016,2026-11-03,15:10:00,PRD-079,Royco Ayam/Sapi,barang_keluar,4,10,6,Rina,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-017,2026-11-03,17:30:00,PRD-099,Pampers XXL,barang_keluar,3,8,5,Bu Hesti,Pemilik Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-018,2026-11-04,09:20:00,PRD-066,Roma Bonita Keju Susu 30 gr,barang_masuk,12,14,26,Bu Hesti,Pemilik Warung,Restock Faktur PT Cipta Niaga Semesta FG587225,sintetis_berbasis_faktur
+MOV-019,2026-11-04,09:22:00,PRD-067,Better Caramel 27 gr,barang_masuk,10,14,24,Bu Hesti,Pemilik Warung,Restock Faktur PT Cipta Niaga Semesta FG587225,sintetis_berbasis_faktur
+MOV-020,2026-11-04,10:45:00,PRD-089,Sabun Lifebuoy Total10 100 gr,barang_masuk,4,24,28,Bu Hesti,Pemilik Warung,Restock Faktur PT UBN (Unilever) 26VSM007250,sintetis_berbasis_faktur
+MOV-021,2026-11-04,10:47:00,PRD-090,Shampo Lifebuoy Anti Ketombe,barang_masuk,3,19,22,Bu Hesti,Pemilik Warung,Restock Faktur PT UBN (Unilever) 26VSM007250,sintetis_berbasis_faktur
+MOV-022,2026-11-04,10:50:00,PRD-100,Sunlight Lime 260 gr,barang_masuk,12,18,30,Bu Hesti,Pemilik Warung,Restock Faktur PT UBN (Unilever) 26VSM007250,sintetis_berbasis_faktur
+MOV-023,2026-11-04,13:15:00,PRD-001,Telur Ayam Ras 1 kg,barang_keluar,5,14,9,Rina,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-024,2026-11-04,14:50:00,PRD-021,Intermie Goreng,barang_keluar,4,16,12,Rina,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-025,2026-11-04,16:10:00,PRD-036,DSS Magnum Kretek 12,barang_keluar,3,20,17,Budi,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-026,2026-11-04,17:40:00,PRD-093,Pepsodent 75 gr,barang_keluar,3,8,5,Rina,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-027,2026-11-05,10:40:00,PRD-032,Sampoerna A Mild 12,barang_masuk,2,9,11,Bu Hesti,Pemilik Warung,Restock Faktur PT HM Sampoerna TTKG0104633110,sintetis_berbasis_faktur
+MOV-028,2026-11-05,10:42:00,PRD-033,Dji Sam Soe Super Premium 12 Maestro,barang_masuk,13,14,27,Bu Hesti,Pemilik Warung,Restock Faktur PT HM Sampoerna TTKG0104633110,sintetis_berbasis_faktur
+MOV-029,2026-11-05,10:45:00,PRD-036,DSS Magnum Kretek 12,barang_masuk,7,17,24,Bu Hesti,Pemilik Warung,Restock Faktur PT HM Sampoerna TTKG0104633110,sintetis_berbasis_faktur
+MOV-030,2026-11-05,10:47:00,PRD-037,Marlboro Filter Black Motion 16,barang_masuk,1,8,9,Bu Hesti,Pemilik Warung,Restock Faktur PT HM Sampoerna TTKG0104633110,sintetis_berbasis_faktur
+MOV-031,2026-11-05,11:30:00,PRD-046,Mountea Blackcurrant 160 mL,barang_masuk,24,18,42,Bu Hesti,Pemilik Warung,Restock Faktur PT Sinar Niaga Sejahtera 0060-26-000067161,sintetis_berbasis_faktur
+MOV-032,2026-11-05,11:32:00,PRD-048,Clevo UHT Cokelat 115 mL,barang_masuk,6,14,20,Bu Hesti,Pemilik Warung,Restock Faktur PT Sinar Niaga Sejahtera 0060-26-000067161,sintetis_berbasis_faktur
+MOV-033,2026-11-05,14:15:00,PRD-002,Minyak Goreng 1 L,barang_keluar,4,13,9,Rina,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-034,2026-11-05,15:30:00,PRD-016,Indomie Goreng,barang_keluar,10,20,10,Rina,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-035,2026-11-05,16:45:00,PRD-074,Wafer Tango 2000,barang_keluar,4,9,5,Budi,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-036,2026-11-05,18:10:00,PRD-124,Plastik Kiloan 1 kg,barang_keluar,2,9,7,Bu Hesti,Pemilik Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-037,2026-11-06,08:30:00,PRD-001,Telur Ayam Ras 1 kg,barang_masuk,15,9,24,Bu Hesti,Pemilik Warung,Kulakan Beruang 1 peti 15 kg,sintetis_simulasi
+MOV-038,2026-11-06,13:20:00,PRD-031,Sampoerna A Mild 16,barang_keluar,4,10,6,Budi,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-039,2026-11-06,16:50:00,PRD-108,Tolak Angin Cair,barang_keluar,4,9,5,Rina,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-040,2026-11-07,09:00:00,PRD-016,Indomie Goreng,barang_masuk,40,10,50,Bu Hesti,Pemilik Warung,Kulakan Indomarco 1 dus isi 40 pcs,sintetis_simulasi
+MOV-041,2026-11-07,11:40:00,PRD-003,Gulaku 1 kg,barang_keluar,5,12,7,Rina,Penjaga Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-042,2026-11-07,15:15:00,PRD-018,Indomie Soto,barang_keluar,9,20,11,Budi,Penjaga Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-043,2026-11-08,08:45:00,PRD-002,Minyak Goreng 1 L,barang_masuk,12,9,21,Bu Hesti,Pemilik Warung,Kulakan Candra 1 karton 12 L,sintetis_simulasi
+MOV-044,2026-11-08,10:30:00,PRD-001,Telur Ayam Ras 1 kg,barang_keluar,7,24,17,Rina,Penjaga Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-045,2026-11-08,12:10:00,PRD-016,Indomie Goreng,barang_keluar,11,50,39,Rina,Penjaga Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-046,2026-11-08,14:00:00,PRD-019,Mie Sedaap Goreng,barang_keluar,10,16,6,Budi,Penjaga Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-047,2026-11-08,15:30:00,PRD-050,Teh Gelas Botol 350 mL,barang_keluar,6,10,4,Rina,Penjaga Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-048,2026-11-08,17:20:00,PRD-058,Air Mineral Tripanca Gelas,barang_keluar,4,8,4,Budi,Penjaga Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-049,2026-11-09,11:05:00,PRD-045,Korek Gas Daiwa,barang_keluar,4,72,68,Budi,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-050,2026-11-09,16:15:00,PRD-102,SoKlin Liquid 1000,barang_keluar,3,6,3,Rina,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-051,2026-11-10,09:10:00,PRD-003,Gulaku 1 kg,barang_masuk,15,7,22,Bu Hesti,Pemilik Warung,Kulakan Candra 15 kg,sintetis_simulasi
+MOV-052,2026-11-10,14:40:00,PRD-079,Royco Ayam/Sapi,barang_keluar,3,6,3,Rina,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-053,2026-11-11,08:50:00,PRD-001,Telur Ayam Ras 1 kg,penyesuaian_stok,-1,17,16,Bu Hesti,Pemilik Warung,Stock opname fisik: 1 kg telur pecah saat bongkar,sintetis_simulasi
+MOV-054,2026-11-11,13:20:00,PRD-031,Sampoerna A Mild 16,barang_keluar,3,6,3,Budi,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-055,2026-11-11,16:00:00,PRD-067,Better Caramel 27 gr,barang_keluar,3,24,21,Rina,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-056,2026-11-12,09:30:00,PRD-019,Mie Sedaap Goreng,barang_masuk,40,6,46,Bu Hesti,Pemilik Warung,Kulakan Wings 1 dus isi 40 pcs,sintetis_simulasi
+MOV-057,2026-11-12,11:50:00,PRD-016,Indomie Goreng,barang_keluar,8,39,31,Rina,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-058,2026-11-12,14:15:00,PRD-037,Marlboro Filter Black Motion 16,barang_keluar,2,9,7,Budi,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-059,2026-11-12,15:40:00,PRD-093,Pepsodent 75 gr,barang_keluar,3,5,2,Rina,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-060,2026-11-12,17:25:00,PRD-100,Sunlight Lime 260 gr,barang_keluar,3,30,27,Rina,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-061,2026-11-13,10:45:00,PRD-018,Indomie Soto,barang_keluar,6,11,5,Rina,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-062,2026-11-13,13:30:00,PRD-066,Roma Bonita Keju Susu 30 gr,barang_keluar,3,26,23,Rina,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-063,2026-11-13,16:55:00,PRD-099,Pampers XXL,barang_keluar,2,5,3,Bu Hesti,Pemilik Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-064,2026-11-14,08:30:00,PRD-001,Telur Ayam Ras 1 kg,barang_keluar,6,16,10,Rina,Penjaga Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-065,2026-11-14,10:15:00,PRD-002,Minyak Goreng 1 L,barang_keluar,6,21,15,Rina,Penjaga Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-066,2026-11-14,12:00:00,PRD-032,Sampoerna A Mild 12,barang_keluar,3,11,8,Budi,Penjaga Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-067,2026-11-14,13:45:00,PRD-046,Mountea Blackcurrant 160 mL,barang_keluar,5,42,37,Rina,Penjaga Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-068,2026-11-14,15:10:00,PRD-050,Teh Gelas Botol 350 mL,barang_keluar,4,4,0,Budi,Penjaga Warung,Pencatatan keluar harian; stok menjadi habis,sintetis_simulasi
+MOV-069,2026-11-14,16:25:00,PRD-074,Wafer Tango 2000,barang_keluar,3,5,2,Rina,Penjaga Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-070,2026-11-14,18:05:00,PRD-090,Shampo Lifebuoy Anti Ketombe,barang_keluar,2,22,20,Bu Hesti,Pemilik Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-071,2026-11-15,09:00:00,PRD-021,Intermie Goreng,barang_masuk,40,12,52,Bu Hesti,Pemilik Warung,Kulakan Indomarco 1 dus isi 40 pcs,sintetis_simulasi
+MOV-072,2026-11-15,10:40:00,PRD-003,Gulaku 1 kg,barang_keluar,5,22,17,Rina,Penjaga Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-073,2026-11-15,12:20:00,PRD-016,Indomie Goreng,barang_keluar,10,31,21,Rina,Penjaga Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-074,2026-11-15,13:50:00,PRD-033,Dji Sam Soe Super Premium 12 Maestro,barang_keluar,4,27,23,Budi,Penjaga Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-075,2026-11-15,15:00:00,PRD-048,Clevo UHT Cokelat 115 mL,barang_keluar,3,20,17,Rina,Penjaga Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-076,2026-11-15,16:15:00,PRD-058,Air Mineral Tripanca Gelas,barang_keluar,4,4,0,Budi,Penjaga Warung,Pencatatan keluar harian; stok menjadi habis,sintetis_simulasi
+MOV-077,2026-11-15,17:30:00,PRD-089,Sabun Lifebuoy Total10 100 gr,barang_keluar,2,28,26,Rina,Penjaga Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-078,2026-11-15,18:40:00,PRD-108,Tolak Angin Cair,barang_keluar,3,5,2,Bu Hesti,Pemilik Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-079,2026-11-16,10:00:00,PRD-019,Mie Sedaap Goreng,barang_keluar,4,46,42,Rina,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-080,2026-11-16,11:45:00,PRD-031,Sampoerna A Mild 16,barang_keluar,3,3,0,Budi,Penjaga Warung,Pencatatan keluar harian; stok menjadi habis,sintetis_simulasi
+MOV-081,2026-11-16,14:20:00,PRD-045,Korek Gas Daiwa,barang_keluar,4,68,64,Budi,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-082,2026-11-16,17:00:00,PRD-124,Plastik Kiloan 1 kg,penyesuaian_stok,-1,7,6,Bu Hesti,Pemilik Warung,Stock opname fisik: 1 pak digunakan untuk bungkus warung,sintetis_simulasi
+MOV-083,2026-11-17,11:30:00,PRD-018,Indomie Soto,barang_keluar,5,5,0,Rina,Penjaga Warung,Pencatatan keluar harian; stok menjadi habis,sintetis_simulasi
+MOV-084,2026-11-17,15:45:00,PRD-102,SoKlin Liquid 1000,barang_keluar,2,3,1,Rina,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-085,2026-11-18,10:20:00,PRD-001,Telur Ayam Ras 1 kg,barang_keluar,5,10,5,Rina,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-086,2026-11-18,16:10:00,PRD-036,DSS Magnum Kretek 12,barang_keluar,3,24,21,Budi,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-087,2026-11-19,09:40:00,PRD-002,Minyak Goreng 1 L,barang_keluar,5,15,10,Rina,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-088,2026-11-19,13:15:00,PRD-079,Royco Ayam/Sapi,barang_keluar,3,3,0,Rina,Penjaga Warung,Pencatatan keluar harian; stok menjadi habis,sintetis_simulasi
+MOV-089,2026-11-19,16:50:00,PRD-117,Buku Tulis Sidu 38,barang_keluar,2,26,24,Bu Hesti,Pemilik Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-090,2026-11-20,11:10:00,PRD-016,Indomie Goreng,barang_keluar,7,21,14,Rina,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-091,2026-11-20,17:30:00,PRD-102,SoKlin Liquid 1000,penyesuaian_stok,-1,1,0,Bu Hesti,Pemilik Warung,Stock opname fisik: 1 renceng kemasan bocor; stok habis,sintetis_simulasi
+MOV-092,2026-11-21,09:30:00,PRD-003,Gulaku 1 kg,barang_keluar,5,17,12,Rina,Penjaga Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-093,2026-11-21,12:15:00,PRD-046,Mountea Blackcurrant 160 mL,barang_keluar,5,37,32,Budi,Penjaga Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-094,2026-11-21,14:40:00,PRD-093,Pepsodent 75 gr,barang_keluar,2,2,0,Rina,Penjaga Warung,Pencatatan keluar harian; stok menjadi habis,sintetis_simulasi
+MOV-095,2026-11-21,16:20:00,PRD-100,Sunlight Lime 260 gr,barang_keluar,3,27,24,Rina,Penjaga Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-096,2026-11-22,08:45:00,PRD-001,Telur Ayam Ras 1 kg,barang_keluar,5,5,0,Rina,Penjaga Warung,Pencatatan keluar harian akhir pekan; stok menjadi habis,sintetis_simulasi
+MOV-097,2026-11-22,11:00:00,PRD-016,Indomie Goreng,penyesuaian_stok,-2,14,12,Bu Hesti,Pemilik Warung,Stock opname fisik: 2 pcs pemakaian pribadi keluarga,sintetis_simulasi
+MOV-098,2026-11-22,13:30:00,PRD-037,Marlboro Filter Black Motion 16,barang_keluar,2,7,5,Budi,Penjaga Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-099,2026-11-22,15:10:00,PRD-066,Roma Bonita Keju Susu 30 gr,barang_keluar,3,23,20,Rina,Penjaga Warung,Pencatatan keluar harian akhir pekan,sintetis_simulasi
+MOV-100,2026-11-22,17:00:00,PRD-074,Wafer Tango 2000,barang_keluar,2,2,0,Budi,Penjaga Warung,Pencatatan keluar harian; stok menjadi habis,sintetis_simulasi
+MOV-101,2026-11-23,10:30:00,PRD-021,Intermie Goreng,barang_keluar,4,52,48,Rina,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-102,2026-11-23,13:45:00,PRD-090,Shampo Lifebuoy Anti Ketombe,barang_keluar,2,20,18,Rina,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-103,2026-11-23,17:15:00,PRD-108,Tolak Angin Cair,barang_keluar,2,2,0,Bu Hesti,Pemilik Warung,Pencatatan keluar harian; stok menjadi habis,sintetis_simulasi
+MOV-104,2026-11-24,09:50:00,PRD-019,Mie Sedaap Goreng,barang_keluar,4,42,38,Rina,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-105,2026-11-24,12:20:00,PRD-033,Dji Sam Soe Super Premium 12 Maestro,barang_keluar,3,23,20,Budi,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-106,2026-11-24,14:35:00,PRD-067,Better Caramel 27 gr,barang_keluar,3,21,18,Rina,Penjaga Warung,Pencatatan keluar harian,sintetis_simulasi
+MOV-107,2026-11-24,16:10:00,PRD-099,Pampers XXL,barang_keluar,2,3,1,Bu Hesti,Pemilik Warung,Pencatatan keluar harian; stok kritis,sintetis_simulasi
+MOV-108,2026-11-24,17:45:00,PRD-124,Plastik Kiloan 1 kg,barang_keluar,2,6,4,Rina,Penjaga Warung,Pencatatan keluar harian; stok menipis,sintetis_simulasi
+MOV-109,2026-11-25,09:15:00,PRD-002,Minyak Goreng 1 L,barang_keluar,4,10,6,Rina,Penjaga Warung,Pencatatan keluar harian periode gajian,sintetis_simulasi
+MOV-110,2026-11-25,11:30:00,PRD-032,Sampoerna A Mild 12,barang_keluar,2,8,6,Budi,Penjaga Warung,Pencatatan keluar harian periode gajian,sintetis_simulasi
+MOV-111,2026-11-25,14:00:00,PRD-045,Korek Gas Daiwa,barang_keluar,4,64,60,Budi,Penjaga Warung,Pencatatan keluar harian periode gajian,sintetis_simulasi
+MOV-112,2026-11-25,16:20:00,PRD-048,Clevo UHT Cokelat 115 mL,barang_keluar,2,17,15,Rina,Penjaga Warung,Pencatatan keluar harian periode gajian,sintetis_simulasi
+MOV-113,2026-11-26,09:00:00,PRD-003,Gulaku 1 kg,barang_keluar,4,12,8,Rina,Penjaga Warung,Pencatatan keluar harian periode gajian,sintetis_simulasi
+MOV-114,2026-11-26,11:20:00,PRD-016,Indomie Goreng,barang_keluar,8,12,4,Rina,Penjaga Warung,Pencatatan keluar harian periode gajian; stok kritis,sintetis_simulasi
+MOV-115,2026-11-26,14:45:00,PRD-036,DSS Magnum Kretek 12,barang_keluar,2,21,19,Budi,Penjaga Warung,Pencatatan keluar harian periode gajian,sintetis_simulasi
+MOV-116,2026-11-26,17:10:00,PRD-089,Sabun Lifebuoy Total10 100 gr,barang_keluar,2,26,24,Bu Hesti,Pemilik Warung,Pencatatan keluar harian periode gajian,sintetis_simulasi
+MOV-117,2026-11-27,10:05:00,PRD-002,Minyak Goreng 1 L,barang_keluar,3,6,3,Rina,Penjaga Warung,Pencatatan keluar harian periode gajian; stok kritis,sintetis_simulasi
