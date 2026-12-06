@@ -1,4 +1,4 @@
-# Data Science & Inventory Analytics — Warung Sembako Mbak Hesti
+# Data Science & Inventory Analytics Warung Sembako Mbak Hesti
 
 **Capstone Project Asah 2026** (*led by Dicoding, supported by GoTo*)  
 **ID Tim**: `A26-CS153` | **UMKM Mitra**: Warung Sembako Mbak Hesti (Kedaton, Bandar Lampung)  
